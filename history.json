@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:35:08.242369+00:00",
+  "generated_at": "2026-12-01T15:29:44.523066+00:00",
   "entries": {
     "ACSC_Information_Security_Manual_ISM": [
       {
@@ -132,26 +132,6 @@
         "priority": "medium",
         "verdict": null,
         "summary": "Analysis failed.",
-        "changed_documents": []
-      },
-      {
-        "timestamp": "2025-12-01T12:27:50",
-        "analysis_path": "logs/Anthropic_Legal_Policies_20251201_122750_analysis.json",
-        "snapshot_path": "logs/Anthropic_Legal_Policies_20251201_122750_snapshot.txt",
-        "priority": "medium",
-        "verdict": null,
-        "summary": "Analysis failed.",
-        "changed_documents": []
-      }
-    ],
-    "Digital_gov_au_AI_Policy": [
-      {
-        "timestamp": "2025-11-30T12:11:36",
-        "analysis_path": "logs/Digital_gov_au_AI_Policy_20251130_121136_analysis.json",
-        "snapshot_path": "logs/Digital_gov_au_AI_Policy_20251130_121136_snapshot.txt",
-        "priority": "High",
-        "verdict": null,
-        "summary": "The Digital.gov.au AI Policy has been updated and is now publicly accessible.  The policy outlines principles and requirements for Australian government agencies' use of artificial intelligence, emphasizing responsible implementation, transparency, and ongoing evaluation.  Key changes include the establishment of accountable officials within agencies, mandatory transparency statements, recommended staff training, and a focus on risk mitigation and ethical considerations.  The policy explicitly excludes the defense portfolio and the national intelligence community, although voluntary adoption of elements is permitted where feasible.",
         "changed_documents": []
       }
     ],
@@ -1390,15 +1370,6 @@
         "timestamp": "2025-12-12T12:07:49",
         "analysis_path": "logs/Perplexity_AI_Legal_Policies_20251212_120749_analysis.json",
         "snapshot_path": "logs/Perplexity_AI_Legal_Policies_20251212_120749_snapshot.txt",
-        "priority": "medium",
-        "verdict": null,
-        "summary": "Analysis failed.",
-        "changed_documents": []
-      },
-      {
-        "timestamp": "2025-11-30T12:12:40",
-        "analysis_path": "logs/Perplexity_AI_Legal_Policies_20251130_121240_analysis.json",
-        "snapshot_path": "logs/Perplexity_AI_Legal_Policies_20251130_121240_snapshot.txt",
         "priority": "medium",
         "verdict": null,
         "summary": "Analysis failed.",
