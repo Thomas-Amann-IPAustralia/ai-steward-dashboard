@@ -2,6 +2,422 @@
   "month": "2026-10",
   "items": [
     {
+      "id": "0d82332c5791a898",
+      "kind": "news",
+      "title": "Monday Briefing: Early advice from joint select committee on AI",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaW9lY21sMGRsQVYwUENSUDhiQ25TRFlpWUhHVEZHVkxoWUFQMmYzNDlhWmUwX2l0REFrQ0ZHa0lJeHZzRF9tVDQtSzVwVGFwMXNITkV2RG9IVkVsUjVXTUI5eFhpUzZqZUdTam9qMFJUTTBKMjRjQXoteHNOa1VTQ1VrMVlvaGxPM1QyaUNFRHRUNnZuUkk0UFpsQVZXQzhPVmhn",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "The Mandarin",
+      "published": "2026-10-18T19:54:10+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "276499081f510b3b",
+      "kind": "news",
+      "title": "AI security training soars amid rising threats",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVVhrVzhhbVQ2RHNtajk0T2dFT3F6b00xYlpHNERCNjAwOTdFZkxYSHBmVF9WR3AwTzdrU2t2eFMzQlpBMVNtbHhyWUJ1ZjBCdkFzNE9aWkRZSHVkczZ0SXlzc2NoSVptZlQ1WFpiZEFaT0l0dklxZVVUWjNsbGdVX2Y0NA",
+      "source_id": "gov-au-ai",
+      "source_name": "Australian Government websites",
+      "category": "Australian Government",
+      "publisher": "Air Force – The Runway",
+      "published": "2026-10-18T19:47:41+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "AI risk, safety or governance development",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "0f0d7a348861d015",
+      "kind": "news",
+      "title": "Spy agencies face AI legal vacuum as security watchdog review stalls",
+      "url": "https://www.canberratimes.com.au/story/9368764/australian-spy-agencies-face-scrutiny-over-unregulated-ai-use/?src=rss",
+      "source_id": "canberra-times",
+      "source_name": "The Canberra Times",
+      "category": "Australian news",
+      "publisher": "The Canberra Times",
+      "published": "2026-10-18T18:30:00+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "National security law watchdog reveals 'gap' in AI rules.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "AI regulation or government policy elsewhere",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "paywalled": true
+    },
+    {
+      "id": "ee73552f91c9d0a2",
+      "kind": "news",
+      "title": "A small group of AI companies are creating a lopsided US economy",
+      "url": "https://www.abc.net.au/news/2026-10-19/ai-stock-market-concentration-data/107261078",
+      "source_id": "abc-news-ai",
+      "source_name": "ABC News — AI",
+      "category": "Australian news",
+      "publisher": "ABC News",
+      "published": "2026-10-18T18:00:00+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "Experts say AI's dominance of the US market brings risks all of its own.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "ee03edab36741f4b",
+      "kind": "news",
+      "title": "Ex-New York major warns of AI job threat to Melbourne workers",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVENFTm9mWE1iLURubXJzeEpQTTFGRTdVb1lYNHdmNC03OEtCZnFxUENqVWxKeS1LMnBzY2xhcUdVYm5hcTloQlJBVkg0QlZzNTZ5YUZEdEpmck03Y0hjcWhhNFBOYlhKcVc1RHVtelRfck9EaDVfak5GZXJKS3RyNWRhTVZ6Q2NpWno5THJIeFdNakZ5QktsZ2dPVENMUEQ5bDktclZyUUNYQnZRRUJreE1xOVBtb0xOS0wtRVpZb1Q",
+      "source_id": "au-ai-regulation",
+      "source_name": "Australian AI regulation coverage",
+      "category": "Australian news",
+      "publisher": "SMH.com.au",
+      "published": "2026-10-18T18:00:00+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "coverage": [
+        {
+          "title": "Ex-New York mayor warns of AI job threat to Melbourne workers",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY2lZZ3ZoOXV0eWxCMDJIRlhQNEdibTJMYk1KSHVEemV2UjR3dmJBWFFGenRabWhjeFhXTFZFZ1hVTWVBeGxmTF9nT19QMmdRLWd4WXdZaDgxbUV1SkxMV1F1YkhjdFQ1WTF3MkFRRUNPUFVVUnprZ0JHNGJNemZWelcyTmFFRktMMlJ4bzZYU2ZtdS1HaXVud2JLbktIMlRTVlZoN0NrVWNjaVZzOTlLUDYxMnVJdWJFYzFLYmhydFNTbkpPY01ETDFlMjd4cXdMbXBWdXJXUGlYSm1WenhN",
+          "publisher": "SMH.com.au",
+          "published": "2026-10-18T18:00:00+00:00"
+        },
+        {
+          "title": "Ex-New York mayor warns of AI job threat to Melbourne workers",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbXlfLWFVNUZfWEZaVkNyVndUZFlmaW1WMGE4SFpiXy0tQ2RTMS1KS0Y0Q21wN2NOcnFZcE00RzhuMDV4OXRVdjdnZXVrTFFGbm9MdnBMdTZCZk9LXzRzNThpdVo0c2l4MlM4dWVlV3Uwa0FTVDktTlprOGNTYlNydy12akJab25WSzQ3SUhEVXJla1BxLXJJOW83c1J3bF8yNzZSNmhtVG9WXzVQMElWUlpfSUZMdEQtSmZxV2FTWjRtVzZW",
+          "publisher": "The Age",
+          "published": "2026-10-18T18:00:00+00:00"
+        },
+        {
+          "title": "Ex-New York mayor warns of AI job threat to Melbourne workers",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObElJXzBkM1A5RVBtbmUzUzVMZGtrRmliQlNtNzZEd0Y0bktRM2VvZld2Nk4xV094eGxxU3JGcnE2VC1GMTNyRkVLWFFEQU1QeF9EMnQweVZNV0VmSWY0ZlRHc0JYbkhkdjJ2Q2J2b291VUhIUXY5SWg5dkxvMHZiWWJmLXRneGVKdURDa19uLXIzZTdSdGNjNnpIM0dJT2xmdzFOeThGak8xLTNrMjRpNGltNVZfdVFmclU4dnJsMEU",
+          "publisher": "SMH.com.au",
+          "published": "2026-10-18T18:00:00+00:00"
+        },
+        {
+          "title": "Ex-New York mayor warns of AI job threat to Melbourne workers",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRV9LU2dzd3lQYWFzUEpKOUpkaFFVVnp2YVV2YkhXejdBMi0xOGdLcU9wVTZLZ0dfeDBBYUxxZjZ5M0UtVVhkWXBNUXptYU9RTzYwbkhMOTJqWmFaZjhGV1ZHcXp6dUthTmdxQk05eHZXNi1jZHJhYUNjLXdIclg1Q01GWGE2N3dINWVwNWZQNm9uTHM3ME9aYmtnUThUdmhIbmwxVGRER2EtbE4yT3lMQmd5TW9qUWxDVW84VUJFV0J6NUxwSi1NTnZmMUFNQQ",
+          "publisher": "Brisbane Times",
+          "published": "2026-10-19T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e605a6d25def6fc5",
+      "kind": "news",
+      "title": "AI customer service giving consumers an error message",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVFhuUjlFcUxTTVJVdlVURy1UVVJNY25pVUZuUGlPSmJEN2hxZ01HaG9BSzNGSU5qb2FNZEYtRkhZS2RiRDlCa3FQWE8zRmJERFNnYTduQjUzV0Z4U1EtNHhwYU9SQWtkVnVERTgxYnhSc18zcDJxTG9FLTNZRnNvOQ",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "Yahoo News Australia",
+      "published": "2026-10-18T16:30:00+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "coverage": [
+        {
+          "title": "AI customer service giving consumers an error message",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzJqdnFkZnZGN0hwMTdyT3l5MmtFV0t0blJ2RFI2VWl3SGo0NW5DRlR5Q0FBY2FHVUZUek1PU0ZJREk5UkVoTE9UcTdBTjNiM1pMQlVLMkNocVRyd3NwTzBKeDBJY25ndlg1OENNNTMxQTRObTdkdDZ5alNHcE9fcEUwakl6UktZajBtVlhGN3lxdzlnU1hNc0xqSWlVS0V2",
+          "publisher": "Bunbury Mail",
+          "published": "2026-10-18T16:34:44+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2d15a0b6a9af0061",
+      "kind": "news",
+      "title": "‘Not our friends’: Victorian Coalition warns Advance’s ‘bizarre’ AI campaign may cost it majority government",
+      "url": "https://www.theguardian.com/australia-news/2026/oct/19/victorian-election-advance-campaign-undermining-liberal-national-ntwnfb",
+      "source_id": "guardian-au-ai",
+      "source_name": "Guardian Australia — AI",
+      "category": "Australian news",
+      "publisher": "The Guardian",
+      "published": "2026-10-18T14:00:02+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "Exclusive: Rightwing lobby group, which says state poll is trial run for next federal election, accused of undermining Victorian Liberal messaging",
+      "tldr": "",
+      "relevance": 3,
+      "relevance_reason": "Australian government or policy development on AI",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "b412ca54e56e0f48",
+      "kind": "news",
+      "title": "Why the ugly history of IQ testing matters for AI and education",
+      "url": "https://theconversation.com/why-the-ugly-history-of-iq-testing-matters-for-ai-and-education-293661",
+      "source_id": "conversation-ai",
+      "source_name": "The Conversation — AI",
+      "category": "Analysis",
+      "publisher": "The Conversation",
+      "published": "2026-10-18T12:35:04+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "To figure out what AI may be understood as replacing, we need to examine intelligence as a historical and dangerous idea — rather than as a biological fact.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "d936e572e2f6f549",
+      "kind": "news",
+      "title": "Data centres: Opposing them and developing them are not the only two choices",
+      "url": "https://theconversation.com/data-centres-opposing-them-and-developing-them-are-not-the-only-two-choices-291528",
+      "source_id": "conversation-ai",
+      "source_name": "The Conversation — AI",
+      "category": "Analysis",
+      "publisher": "The Conversation",
+      "published": "2026-10-18T12:23:10+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "The question is not whether Canada builds more data centres, but what it asks of them before they draw on public systems and local landscapes.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "c0bfa30a82713db0",
+      "kind": "incident",
+      "title": "Iranian Official Warns Gulf States Over Support for AI Firms Linked to Military Harm",
+      "url": "https://oecd.ai/en/incidents/2026-10-18-06eb",
+      "source_id": "oecd-aim-government",
+      "source_name": "OECD AI Incidents Monitor — government, worldwide",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-10-18T00:00:00+00:00",
+      "first_seen": "2026-10-20T04:31:04.875401+00:00",
+      "summary": "Iranian parliament speaker Mohammad Bagher Ghalibaf warned Gulf states and regional investors against supporting AI and data companies allegedly involved in military aggression and the killing of children. He threatened punitive action if resources are provided to such firms, highlighting concerns over AI's role in…",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "AI incident involving government",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-10-18-06eb",
+        "country": "Iran",
+        "country_code": "IRN",
+        "harm_level": "AI hazard",
+        "harm_types": [
+          "Physical (death)"
+        ],
+        "harmed_entities": [
+          "Children"
+        ],
+        "industries": [
+          "Government, security, and defence"
+        ],
+        "principles": [
+          "Respect of human rights",
+          "Safety"
+        ],
+        "autonomy_level": "",
+        "articles": 26,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "e6bf0ee51b2fc7fa",
+      "kind": "incident",
+      "title": "Army Officer's Wife Booked for Espionage Using AI Tools in Jammu",
+      "url": "https://oecd.ai/en/incidents/2026-10-18-452c",
+      "source_id": "oecd-aim-government",
+      "source_name": "OECD AI Incidents Monitor — government, worldwide",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-10-18T00:00:00+00:00",
+      "first_seen": "2026-10-20T04:31:04.875401+00:00",
+      "summary": "An Army officer's wife in Jammu, India, was booked for alleged espionage after using AI tools ChatGPT and Claude to prepare analytical papers on sensitive national security topics. Authorities allege she shared this information with suspected Chinese intelligence operatives, raising concerns over AI's role in…",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "Anthropic_Legal_Policies",
+        "OpenAI_Consumer_Terms"
+      ],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-10-18-452c",
+        "country": "India",
+        "country_code": "IND",
+        "harm_level": "AI incident",
+        "harm_types": [
+          "Public interest"
+        ],
+        "harmed_entities": [
+          "Government"
+        ],
+        "industries": [
+          "Government, security, and defence"
+        ],
+        "principles": [
+          "Accountability",
+          "Robustness & digital security"
+        ],
+        "autonomy_level": "No-action autonomy (human support)",
+        "articles": 13,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "7cdfd386874d9ffd",
+      "kind": "incident",
+      "title": "UN Launches Initiative to Address Military AI Risks",
+      "url": "https://oecd.ai/en/incidents/2026-10-18-173a",
+      "source_id": "oecd-aim-government",
+      "source_name": "OECD AI Incidents Monitor — government, worldwide",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-10-18T00:00:00+00:00",
+      "first_seen": "2026-10-23T04:26:31.176549+00:00",
+      "summary": "The United Nations, through its disarmament research institute (UNIDIR), is launching an international forum to address the potential risks of military use of artificial intelligence, including concerns about loss of human control over weapons and escalation of conflicts. The initiative aims to foster global dialogue…",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-10-18-173a",
+        "country": "Switzerland",
+        "country_code": "CHE",
+        "harm_level": "AI hazard",
+        "harm_types": [
+          "Physical (death)",
+          "Public interest"
+        ],
+        "harmed_entities": [
+          "General public"
+        ],
+        "industries": [
+          "Government, security, and defence"
+        ],
+        "principles": [
+          "Safety",
+          "Democracy & human autonomy"
+        ],
+        "autonomy_level": "High-action autonomy (human-out-of-the-loop)",
+        "articles": 27,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "e9a221f8052b52a3",
+      "kind": "incident",
+      "title": "KIC Uses Chinese AI Models, Including U.S.-Sanctioned Entity, for Sensitive Document Processing",
+      "url": "https://oecd.ai/en/incidents/2026-10-18-abf7",
+      "source_id": "oecd-aim-government",
+      "source_name": "OECD AI Incidents Monitor — government, worldwide",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-10-18T00:00:00+00:00",
+      "first_seen": "2026-10-24T04:16:50.423636+00:00",
+      "summary": "South Korea's sovereign wealth fund KIC deployed Chinese AI models, including one from a U.S.-sanctioned institution, to process sensitive internal and governmental documents. The lack of security vetting and use of sanctioned technology raised significant national security and confidentiality risks, sparking…",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "AI risk, safety or governance development",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-10-18-abf7",
+        "country": "Korea",
+        "country_code": "KOR",
+        "harm_level": "AI hazard",
+        "harm_types": [
+          "Public interest"
+        ],
+        "harmed_entities": [
+          "Government"
+        ],
+        "industries": [
+          "Government, security, and defence"
+        ],
+        "principles": [
+          "Robustness & digital security",
+          "Privacy & data governance"
+        ],
+        "autonomy_level": "Low-action autonomy (human-in-the-loop)",
+        "articles": 11,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "045789286b138fbe",
+      "kind": "news",
+      "title": "How artificial intelligence is helping the lobster industry",
+      "url": "https://www.abc.net.au/news/2026-10-18/lobster-industry-ai-tools-helping-tracing-landline/107211678",
+      "source_id": "abc-news-ai",
+      "source_name": "ABC News — AI",
+      "category": "Australian news",
+      "publisher": "ABC News",
+      "published": "2026-10-17T21:22:29+00:00",
+      "first_seen": "2026-10-18T04:14:58.128086+00:00",
+      "summary": "Artificial intelligence technology capable of recognising individual lobsters is being used in a bid to strengthen consumer trust — and even break into new markets.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "ceb56a933f694307",
+      "kind": "news",
+      "title": "The AI Takeover: Who Controls Our Future? | Four Corners Documentary Glasgow Southside Constituency (JAoeJUXher)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuRWhjdG1nbHIyWEZtZ3pWdUNYSS16SUFtVExHUDRnNHhpRkNobDdjSjF2VURKdGp2MHZjNFRScFh4VXBUTmE1bzFVazJMUE1vTnlkNHZlUW54YjM2S1NyMWl2LVNNbVR0a01j",
+      "source_id": "au-ai-regulation",
+      "source_name": "Australian AI regulation coverage",
+      "category": "Australian news",
+      "publisher": "Unisba Media",
+      "published": "2026-10-17T18:15:28+00:00",
+      "first_seen": "2026-10-19T04:23:38.862396+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
       "id": "6d4f5b75eb372f12",
       "kind": "news",
       "title": "This Coming Age of Artificial Intelligence",
