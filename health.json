@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T14:37:01.515230+00:00",
+  "generated_at": "2026-12-12T14:26:08.004708+00:00",
   "overall": "failing",
-  "error_rate": 0.1839,
+  "error_rate": 0.1765,
   "sources": {
     "Digital.gov.au AI Policy": {
       "file_id": "Digital_gov_au_AI_Policy",
       "status": "ok",
-      "last_success": "2026-12-12T00:33:56.573276+10:00",
+      "last_success": "2026-12-13T00:23:32.049708+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 7,
@@ -16,7 +16,7 @@
     "National Archives of Australia - AI Policy": {
       "file_id": "National_Archives_of_Australia_-_AI_Policy",
       "status": "ok",
-      "last_success": "2026-12-12T00:34:29.591413+10:00",
+      "last_success": "2026-12-13T00:24:03.628416+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 1,
@@ -26,7 +26,7 @@
     "Google AI Policies": {
       "file_id": "Google_AI_Policies",
       "status": "ok",
-      "last_success": "2026-12-12T00:34:33.414924+10:00",
+      "last_success": "2026-12-13T00:24:07.792212+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 5,
@@ -36,7 +36,7 @@
     "Anthropic Legal Policies": {
       "file_id": "Anthropic_Legal_Policies",
       "status": "ok",
-      "last_success": "2026-12-12T00:34:35.384821+10:00",
+      "last_success": "2026-12-13T00:24:09.717925+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 3,
@@ -47,15 +47,15 @@
       "file_id": "Perplexity_AI_Legal_Policies",
       "status": "failing",
       "last_success": "2026-11-27T17:48:48.910597+10:00",
-      "days_since_success": 14,
-      "consecutive_failures": 13,
+      "days_since_success": 15,
+      "consecutive_failures": 14,
       "documents_total": 3,
       "documents_failing": 1,
       "failing": [
         {
           "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
           "label": "Terms Of Service",
-          "consecutive_failures": 13,
+          "consecutive_failures": 14,
           "last_success": "2026-11-27T17:48:48.910597+10:00",
           "last_error": "too_short: 332 chars is below the 500 char minimum",
           "status": "failing"
@@ -64,18 +64,27 @@
     },
     "Midjourney Legal Policies": {
       "file_id": "Midjourney_Legal_Policies",
-      "status": "ok",
+      "status": "degraded",
       "last_success": "2026-12-12T00:34:45.812187+10:00",
       "days_since_success": 0,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "documents_total": 2,
-      "documents_failing": 0,
-      "failing": []
+      "documents_failing": 1,
+      "failing": [
+        {
+          "url": "https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service",
+          "label": "Terms Of Service",
+          "consecutive_failures": 1,
+          "last_success": "2026-12-12T00:34:45.812187+10:00",
+          "last_error": "too_short: 334 chars is below the 500 char minimum",
+          "status": "degraded"
+        }
+      ]
     },
     "OpenAI Consumer Terms": {
       "file_id": "OpenAI_Consumer_Terms",
       "status": "ok",
-      "last_success": "2026-12-12T00:34:51.209461+10:00",
+      "last_success": "2026-12-13T00:24:25.487390+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 2,
@@ -86,17 +95,17 @@
       "file_id": "OpenAI_Enterprise_and_API_Terms",
       "status": "failing",
       "last_success": "2026-11-13T16:02:19.504110+10:00",
-      "days_since_success": 28,
-      "consecutive_failures": 27,
+      "days_since_success": 29,
+      "consecutive_failures": 28,
       "documents_total": 5,
       "documents_failing": 1,
       "failing": [
         {
           "url": "https://developers.openai.com/api/docs/guides/your-data",
           "label": "API data controls",
-          "consecutive_failures": 27,
+          "consecutive_failures": 28,
           "last_success": "2026-11-13T16:02:19.504110+10:00",
-          "last_error": "shrank: 15929 chars is 47% of the stored 34241 chars, below the 60% floor",
+          "last_error": "shrank: 16151 chars is 47% of the stored 34241 chars, below the 60% floor",
           "status": "failing"
         }
       ]
@@ -105,7 +114,7 @@
       "file_id": "Microsoft_Consumer_AI_Terms",
       "status": "ok",
       "last_success": "2026-10-10T15:22:15.031405+10:00",
-      "days_since_success": 62,
+      "days_since_success": 63,
       "consecutive_failures": 0,
       "documents_total": 3,
       "documents_failing": 0,
@@ -114,7 +123,7 @@
     "Microsoft Enterprise AI Terms": {
       "file_id": "Microsoft_Enterprise_AI_Terms",
       "status": "ok",
-      "last_success": "2026-12-12T00:35:04.508869+10:00",
+      "last_success": "2026-12-13T00:24:38.320955+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 3,
@@ -124,7 +133,7 @@
     "AWS Bedrock Terms": {
       "file_id": "AWS_Bedrock_Terms",
       "status": "ok",
-      "last_success": "2026-12-12T00:35:05.960028+10:00",
+      "last_success": "2026-12-13T00:24:38.932300+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 5,
@@ -134,7 +143,7 @@
     "Anthropic API and Commercial Terms": {
       "file_id": "Anthropic_API_and_Commercial_Terms",
       "status": "ok",
-      "last_success": "2026-12-12T00:35:07.240117+10:00",
+      "last_success": "2026-12-13T00:24:39.439413+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 3,
@@ -144,7 +153,7 @@
     "Google Enterprise and API AI Terms": {
       "file_id": "Google_Enterprise_and_API_AI_Terms",
       "status": "ok",
-      "last_success": "2026-12-12T00:35:08.428599+10:00",
+      "last_success": "2026-12-13T00:24:40.256244+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 5,
@@ -154,7 +163,7 @@
     "Perplexity Enterprise and API Terms": {
       "file_id": "Perplexity_Enterprise_and_API_Terms",
       "status": "ok",
-      "last_success": "2026-12-12T00:35:12.877764+10:00",
+      "last_success": "2026-12-13T00:24:45.240526+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 2,
@@ -165,15 +174,15 @@
       "file_id": "ACSC_Information_Security_Manual_ISM",
       "status": "failing",
       "last_success": "2026-10-06T15:53:36.631489+10:00",
-      "days_since_success": 66,
-      "consecutive_failures": 65,
+      "days_since_success": 67,
+      "consecutive_failures": 66,
       "documents_total": 1,
       "documents_failing": 1,
       "failing": [
         {
           "url": "https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism",
           "label": "Ism",
-          "consecutive_failures": 65,
+          "consecutive_failures": 66,
           "last_success": "2026-10-06T15:53:36.631489+10:00",
           "last_error": "too_short: 426 chars is below the 500 char minimum",
           "status": "failing"
@@ -183,7 +192,7 @@
     "DTA AI Hub": {
       "file_id": "DTA_AI_Hub",
       "status": "ok",
-      "last_success": "2026-12-12T00:35:22.172635+10:00",
+      "last_success": "2026-12-13T00:24:56.295970+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 1,
@@ -193,7 +202,7 @@
     "DTA AI Technical Standard": {
       "file_id": "DTA_AI_Technical_Standard",
       "status": "ok",
-      "last_success": "2026-12-12T00:35:25.134943+10:00",
+      "last_success": "2026-12-13T00:25:02.358193+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 6,
@@ -203,7 +212,7 @@
     "DTA Agentic AI Addendum": {
       "file_id": "DTA_Agentic_AI_Addendum",
       "status": "ok",
-      "last_success": "2026-12-12T00:35:43.137213+10:00",
+      "last_success": "2026-12-13T00:25:19.057502+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 10,
@@ -213,7 +222,7 @@
     "DTA AI Impact Assessment Tool": {
       "file_id": "DTA_AI_Impact_Assessment_Tool",
       "status": "ok",
-      "last_success": "2026-12-12T00:36:07.928437+10:00",
+      "last_success": "2026-12-13T00:25:44.207277+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 3,
@@ -223,7 +232,7 @@
     "PSPF AI Policy Advisories": {
       "file_id": "PSPF_AI_Policy_Advisories",
       "status": "ok",
-      "last_success": "2026-12-12T00:36:16.129390+10:00",
+      "last_success": "2026-12-13T00:25:52.800509+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 1,
@@ -233,7 +242,7 @@
     "OAIC Commercial AI Privacy Guidance": {
       "file_id": "OAIC_Commercial_AI_Privacy_Guidance",
       "status": "ok",
-      "last_success": "2026-12-12T00:36:50.432503+10:00",
+      "last_success": "2026-12-13T00:25:56.148171+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 1,
@@ -243,7 +252,7 @@
     "NSW Government AI Guidance": {
       "file_id": "NSW_Government_AI_Guidance",
       "status": "ok",
-      "last_success": "2026-12-12T00:36:54.312910+10:00",
+      "last_success": "2026-12-13T00:26:00.650890+10:00",
       "days_since_success": 0,
       "consecutive_failures": 0,
       "documents_total": 3,
@@ -256,31 +265,31 @@
       "kind": "schema_failures",
       "set_name": "Digital.gov.au AI Policy",
       "url": "",
-      "consecutive_failures": 54,
-      "last_success": "2026-12-12T00:33:56.573276+10:00",
+      "consecutive_failures": 55,
+      "last_success": "2026-12-13T00:23:32.049708+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "schema_failures",
       "set_name": "Google AI Policies",
       "url": "",
-      "consecutive_failures": 70,
-      "last_success": "2026-12-12T00:34:33.414924+10:00",
+      "consecutive_failures": 71,
+      "last_success": "2026-12-13T00:24:07.792212+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "schema_failures",
       "set_name": "Anthropic Legal Policies",
       "url": "",
-      "consecutive_failures": 63,
-      "last_success": "2026-12-12T00:34:35.384821+10:00",
+      "consecutive_failures": 64,
+      "last_success": "2026-12-13T00:24:09.717925+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "source_failing",
       "set_name": "Perplexity AI Legal Policies",
       "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
-      "consecutive_failures": 13,
+      "consecutive_failures": 14,
       "last_success": "2026-11-27T17:48:48.910597+10:00",
       "detail": "too_short: 332 chars is below the 500 char minimum"
     },
@@ -288,7 +297,7 @@
       "kind": "schema_failures",
       "set_name": "Perplexity AI Legal Policies",
       "url": "",
-      "consecutive_failures": 49,
+      "consecutive_failures": 50,
       "last_success": "2026-11-27T17:48:48.910597+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
@@ -296,15 +305,15 @@
       "kind": "source_failing",
       "set_name": "OpenAI Enterprise and API Terms",
       "url": "https://developers.openai.com/api/docs/guides/your-data",
-      "consecutive_failures": 27,
+      "consecutive_failures": 28,
       "last_success": "2026-11-13T16:02:19.504110+10:00",
-      "detail": "shrank: 15929 chars is 47% of the stored 34241 chars, below the 60% floor"
+      "detail": "shrank: 16151 chars is 47% of the stored 34241 chars, below the 60% floor"
     },
     {
       "kind": "schema_failures",
       "set_name": "OpenAI Enterprise and API Terms",
       "url": "",
-      "consecutive_failures": 62,
+      "consecutive_failures": 63,
       "last_success": "2026-11-13T16:02:19.504110+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
@@ -321,7 +330,7 @@
       "set_name": "Microsoft Enterprise AI Terms",
       "url": "",
       "consecutive_failures": 15,
-      "last_success": "2026-12-12T00:35:04.508869+10:00",
+      "last_success": "2026-12-13T00:24:38.320955+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
@@ -329,38 +338,38 @@
       "set_name": "AWS Bedrock Terms",
       "url": "",
       "consecutive_failures": 36,
-      "last_success": "2026-12-12T00:35:05.960028+10:00",
+      "last_success": "2026-12-13T00:24:38.932300+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "schema_failures",
       "set_name": "Anthropic API and Commercial Terms",
       "url": "",
-      "consecutive_failures": 71,
-      "last_success": "2026-12-12T00:35:07.240117+10:00",
+      "consecutive_failures": 72,
+      "last_success": "2026-12-13T00:24:39.439413+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "schema_failures",
       "set_name": "Google Enterprise and API AI Terms",
       "url": "",
-      "consecutive_failures": 73,
-      "last_success": "2026-12-12T00:35:08.428599+10:00",
+      "consecutive_failures": 74,
+      "last_success": "2026-12-13T00:24:40.256244+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "schema_failures",
       "set_name": "Perplexity Enterprise and API Terms",
       "url": "",
-      "consecutive_failures": 41,
-      "last_success": "2026-12-12T00:35:12.877764+10:00",
+      "consecutive_failures": 42,
+      "last_success": "2026-12-13T00:24:45.240526+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "source_failing",
       "set_name": "ACSC Information Security Manual (ISM)",
       "url": "https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism",
-      "consecutive_failures": 65,
+      "consecutive_failures": 66,
       "last_success": "2026-10-06T15:53:36.631489+10:00",
       "detail": "too_short: 426 chars is below the 500 char minimum"
     },
@@ -368,24 +377,24 @@
       "kind": "schema_failures",
       "set_name": "DTA AI Hub",
       "url": "",
-      "consecutive_failures": 34,
-      "last_success": "2026-12-12T00:35:22.172635+10:00",
+      "consecutive_failures": 35,
+      "last_success": "2026-12-13T00:24:56.295970+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "schema_failures",
       "set_name": "OAIC Commercial AI Privacy Guidance",
       "url": "",
-      "consecutive_failures": 21,
-      "last_success": "2026-12-12T00:36:50.432503+10:00",
+      "consecutive_failures": 22,
+      "last_success": "2026-12-13T00:25:56.148171+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     },
     {
       "kind": "schema_failures",
       "set_name": "NSW Government AI Guidance",
       "url": "",
-      "consecutive_failures": 43,
-      "last_success": "2026-12-12T00:36:54.312910+10:00",
+      "consecutive_failures": 44,
+      "last_success": "2026-12-13T00:26:00.650890+10:00",
       "detail": "the model returned an invalid response on consecutive runs"
     }
   ],
@@ -455,11 +464,11 @@
       "runs": 29,
       "checks": 87,
       "unchanged": 0,
-      "changed": 53,
+      "changed": 52,
       "filtered": 0,
       "cosmetic": 0,
       "reverted": 0,
-      "rejected": 34,
+      "rejected": 35,
       "failed": 0,
       "baseline": 0,
       "analysed": 0,
@@ -469,12 +478,12 @@
     "Midjourney Legal Policies": {
       "runs": 29,
       "checks": 58,
-      "unchanged": 54,
+      "unchanged": 53,
       "changed": 0,
       "filtered": 0,
       "cosmetic": 0,
       "reverted": 0,
-      "rejected": 4,
+      "rejected": 5,
       "failed": 0,
       "baseline": 0,
       "analysed": 0,
@@ -500,11 +509,11 @@
       "runs": 29,
       "checks": 145,
       "unchanged": 38,
-      "changed": 40,
+      "changed": 39,
       "filtered": 0,
       "cosmetic": 0,
       "reverted": 0,
-      "rejected": 67,
+      "rejected": 68,
       "failed": 0,
       "baseline": 0,
       "analysed": 0,
@@ -514,8 +523,8 @@
     "Microsoft Consumer AI Terms": {
       "runs": 29,
       "checks": 58,
-      "unchanged": 20,
-      "changed": 38,
+      "unchanged": 19,
+      "changed": 39,
       "filtered": 0,
       "cosmetic": 0,
       "reverted": 0,
@@ -544,8 +553,8 @@
     "AWS Bedrock Terms": {
       "runs": 29,
       "checks": 145,
-      "unchanged": 118,
-      "changed": 27,
+      "unchanged": 120,
+      "changed": 25,
       "filtered": 0,
       "cosmetic": 0,
       "reverted": 0,
@@ -574,8 +583,8 @@
     "Google Enterprise and API AI Terms": {
       "runs": 29,
       "checks": 145,
-      "unchanged": 20,
-      "changed": 125,
+      "unchanged": 19,
+      "changed": 126,
       "filtered": 0,
       "cosmetic": 0,
       "reverted": 0,
@@ -709,8 +718,8 @@
     "NSW Government AI Guidance": {
       "runs": 29,
       "checks": 87,
-      "unchanged": 19,
-      "changed": 68,
+      "unchanged": 17,
+      "changed": 70,
       "filtered": 0,
       "cosmetic": 0,
       "reverted": 0,
@@ -724,12 +733,6 @@
   },
   "activity_daily": {
     "Digital.gov.au AI Policy": [
-      {
-        "date": "2026-11-12",
-        "checks": 7,
-        "changed": 4,
-        "unchanged": 3
-      },
       {
         "date": "2026-11-13",
         "checks": 7,
@@ -896,14 +899,15 @@
         "checks": 7,
         "changed": 4,
         "unchanged": 3
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 7,
+        "changed": 4,
+        "unchanged": 3
       }
     ],
     "National Archives of Australia - AI Policy": [
-      {
-        "date": "2026-11-12",
-        "checks": 1,
-        "unchanged": 1
-      },
       {
         "date": "2026-11-13",
         "checks": 1,
@@ -1043,15 +1047,14 @@
         "date": "2026-12-12",
         "checks": 1,
         "unchanged": 1
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 1,
+        "unchanged": 1
       }
     ],
     "Google AI Policies": [
-      {
-        "date": "2026-11-12",
-        "checks": 5,
-        "unchanged": 3,
-        "changed": 2
-      },
       {
         "date": "2026-11-13",
         "checks": 5,
@@ -1216,6 +1219,12 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 5,
+        "unchanged": 3,
+        "changed": 2
+      },
+      {
+        "date": "2026-12-13",
         "checks": 5,
         "unchanged": 3,
         "changed": 2
@@ -1223,11 +1232,6 @@
     ],
     "Anthropic Legal Policies": [
       {
-        "date": "2026-11-12",
-        "checks": 3,
-        "changed": 3
-      },
-      {
         "date": "2026-11-13",
         "checks": 3,
         "changed": 3
@@ -1364,17 +1368,17 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 3,
+        "changed": 3
+      },
+      {
+        "date": "2026-12-13",
         "checks": 3,
         "changed": 3
       }
     ],
     "Perplexity AI Legal Policies": [
       {
-        "date": "2026-11-12",
-        "checks": 3,
-        "changed": 3
-      },
-      {
         "date": "2026-11-13",
         "checks": 3,
         "changed": 3
@@ -1536,14 +1540,15 @@
         "checks": 3,
         "rejected": 1,
         "changed": 2
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 3,
+        "rejected": 1,
+        "changed": 2
       }
     ],
     "Midjourney Legal Policies": [
-      {
-        "date": "2026-11-12",
-        "checks": 2,
-        "unchanged": 2
-      },
       {
         "date": "2026-11-13",
         "checks": 2,
@@ -1687,14 +1692,15 @@
         "date": "2026-12-12",
         "checks": 2,
         "unchanged": 2
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 2,
+        "rejected": 1,
+        "unchanged": 1
       }
     ],
     "OpenAI Consumer Terms": [
-      {
-        "date": "2026-11-12",
-        "checks": 2,
-        "unchanged": 2
-      },
       {
         "date": "2026-11-13",
         "checks": 2,
@@ -1846,15 +1852,14 @@
         "date": "2026-12-12",
         "checks": 2,
         "unchanged": 2
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 2,
+        "unchanged": 2
       }
     ],
     "OpenAI Enterprise and API Terms": [
-      {
-        "date": "2026-11-12",
-        "checks": 5,
-        "unchanged": 2,
-        "changed": 3
-      },
       {
         "date": "2026-11-13",
         "checks": 5,
@@ -2025,6 +2030,13 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 5,
+        "unchanged": 2,
+        "changed": 2,
+        "rejected": 1
+      },
+      {
+        "date": "2026-12-13",
         "checks": 5,
         "unchanged": 2,
         "changed": 2,
@@ -2033,12 +2045,6 @@
     ],
     "Microsoft Consumer AI Terms": [
       {
-        "date": "2026-11-12",
-        "checks": 2,
-        "changed": 1,
-        "unchanged": 1
-      },
-      {
         "date": "2026-11-13",
         "checks": 2,
         "changed": 1,
@@ -2194,17 +2200,17 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 2,
+        "changed": 2
+      },
+      {
+        "date": "2026-12-13",
         "checks": 2,
         "changed": 2
       }
     ],
     "Microsoft Enterprise AI Terms": [
       {
-        "date": "2026-11-12",
-        "checks": 3,
-        "unchanged": 3
-      },
-      {
         "date": "2026-11-13",
         "checks": 3,
         "unchanged": 3
@@ -2351,16 +2357,15 @@
         "checks": 3,
         "unchanged": 1,
         "changed": 2
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 3,
+        "unchanged": 3
       }
     ],
     "AWS Bedrock Terms": [
       {
-        "date": "2026-11-12",
-        "checks": 5,
-        "changed": 2,
-        "unchanged": 3
-      },
-      {
         "date": "2026-11-13",
         "checks": 5,
         "changed": 2,
@@ -2517,16 +2522,15 @@
         "checks": 5,
         "changed": 2,
         "unchanged": 3
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 5,
+        "unchanged": 5
       }
     ],
     "Anthropic API and Commercial Terms": [
       {
-        "date": "2026-11-12",
-        "checks": 3,
-        "changed": 2,
-        "unchanged": 1
-      },
-      {
         "date": "2026-11-13",
         "checks": 3,
         "changed": 2,
@@ -2690,6 +2694,12 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 3,
+        "changed": 2,
+        "unchanged": 1
+      },
+      {
+        "date": "2026-12-13",
         "checks": 3,
         "changed": 2,
         "unchanged": 1
@@ -2697,12 +2707,6 @@
     ],
     "Google Enterprise and API AI Terms": [
       {
-        "date": "2026-11-12",
-        "checks": 5,
-        "changed": 4,
-        "unchanged": 1
-      },
-      {
         "date": "2026-11-13",
         "checks": 5,
         "changed": 4,
@@ -2858,17 +2862,17 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 5,
+        "changed": 5
+      },
+      {
+        "date": "2026-12-13",
         "checks": 5,
         "changed": 5
       }
     ],
     "Perplexity Enterprise and API Terms": [
       {
-        "date": "2026-11-12",
-        "checks": 2,
-        "changed": 2
-      },
-      {
         "date": "2026-11-13",
         "checks": 2,
         "changed": 2
@@ -3005,17 +3009,17 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 2,
+        "changed": 2
+      },
+      {
+        "date": "2026-12-13",
         "checks": 2,
         "changed": 2
       }
     ],
     "ACSC Information Security Manual (ISM)": [
       {
-        "date": "2026-11-12",
-        "checks": 1,
-        "rejected": 1
-      },
-      {
         "date": "2026-11-13",
         "checks": 1,
         "rejected": 1
@@ -3152,17 +3156,17 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 1,
+        "rejected": 1
+      },
+      {
+        "date": "2026-12-13",
         "checks": 1,
         "rejected": 1
       }
     ],
     "DTA AI Hub": [
       {
-        "date": "2026-11-12",
-        "checks": 1,
-        "changed": 1
-      },
-      {
         "date": "2026-11-13",
         "checks": 1,
         "changed": 1
@@ -3301,14 +3305,14 @@
         "date": "2026-12-12",
         "checks": 1,
         "changed": 1
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 1,
+        "changed": 1
       }
     ],
     "DTA AI Technical Standard": [
-      {
-        "date": "2026-11-12",
-        "checks": 6,
-        "unchanged": 6
-      },
       {
         "date": "2026-11-13",
         "checks": 6,
@@ -3448,14 +3452,14 @@
         "date": "2026-12-12",
         "checks": 6,
         "unchanged": 6
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 6,
+        "unchanged": 6
       }
     ],
     "DTA Agentic AI Addendum": [
-      {
-        "date": "2026-11-12",
-        "checks": 10,
-        "unchanged": 10
-      },
       {
         "date": "2026-11-13",
         "checks": 10,
@@ -3595,14 +3599,14 @@
         "date": "2026-12-12",
         "checks": 10,
         "unchanged": 10
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 10,
+        "unchanged": 10
       }
     ],
     "DTA AI Impact Assessment Tool": [
-      {
-        "date": "2026-11-12",
-        "checks": 3,
-        "unchanged": 3
-      },
       {
         "date": "2026-11-13",
         "checks": 3,
@@ -3742,14 +3746,14 @@
         "date": "2026-12-12",
         "checks": 3,
         "unchanged": 3
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 3,
+        "unchanged": 3
       }
     ],
     "PSPF AI Policy Advisories": [
-      {
-        "date": "2026-11-12",
-        "checks": 1,
-        "unchanged": 1
-      },
       {
         "date": "2026-11-13",
         "checks": 1,
@@ -3887,17 +3891,17 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 1,
+        "unchanged": 1
+      },
+      {
+        "date": "2026-12-13",
         "checks": 1,
         "unchanged": 1
       }
     ],
     "OAIC Commercial AI Privacy Guidance": [
       {
-        "date": "2026-11-12",
-        "checks": 1,
-        "changed": 1
-      },
-      {
         "date": "2026-11-13",
         "checks": 1,
         "changed": 1
@@ -4036,15 +4040,14 @@
         "date": "2026-12-12",
         "checks": 1,
         "changed": 1
+      },
+      {
+        "date": "2026-12-13",
+        "checks": 1,
+        "changed": 1
       }
     ],
     "NSW Government AI Guidance": [
-      {
-        "date": "2026-11-12",
-        "checks": 3,
-        "unchanged": 2,
-        "changed": 1
-      },
       {
         "date": "2026-11-13",
         "checks": 3,
@@ -4191,6 +4194,11 @@
       },
       {
         "date": "2026-12-12",
+        "checks": 3,
+        "changed": 3
+      },
+      {
+        "date": "2026-12-13",
         "checks": 3,
         "changed": 3
       }
