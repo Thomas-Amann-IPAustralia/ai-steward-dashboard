@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T22:54:06.243135+10:00",
+  "generated_at": "2026-12-14T23:35:43.502419+10:00",
   "register": {
     "url": "https://www.digital.gov.au/policy/ai/list-of-transparency-statements",
-    "last_checked": "2026-12-13T22:54:06.243135+10:00",
+    "last_checked": "2026-12-14T23:35:43.502419+10:00",
     "last_success": "2026-12-13T22:54:06.243135+10:00",
     "page_updated": "2026-06-23",
-    "consecutive_failures": 0,
-    "last_error": "",
+    "consecutive_failures": 1,
+    "last_error": "register read rejected: found 0 statement link(s), fewer than the 50 expected",
     "document": {
       "etag": null,
       "last_modified": null,
@@ -14,9 +14,9 @@
       "archived_at": null,
       "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
       "http_status": null,
-      "fetch_ms": 3997
+      "fetch_ms": 2278
     },
-    "status": "ok",
+    "status": "degraded",
     "counts": {
       "mandatory": 95,
       "voluntary": 21
@@ -35,10 +35,10 @@
       "document": {
         "doc_id": "y-artificial-intelligence-transparency-statement-04c06de0",
         "label": "Australian Fisheries Management Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 756,
+        "fetch_ms": 950,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -48,7 +48,7 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
@@ -68,10 +68,10 @@
       "document": {
         "doc_id": "reporting-obligations-ai-transparency-statement-7cc07524",
         "label": "Department of Agriculture, Fisheries and Forestry",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 15527,
+        "fetch_ms": 2295,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -82,12 +82,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "administrative-review-tribunal",
@@ -96,15 +96,15 @@
       "obligation": "mandatory",
       "url": "https://www.art.gov.au/ai-transparency-statement",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-12-11",
+      "statement_date": "2026-06-18",
       "last_change": null,
       "document": {
         "doc_id": "ai-transparency-statement-84d0cdf9",
         "label": "Administrative Review Tribunal",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2892,
+        "fetch_ms": 121960,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -115,16 +115,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
-        "suspect_length": 472,
+        "suspect_length": 68,
         "previous_hashes": null,
         "diff_added": 17,
         "diff_removed": 14,
         "cosmetic_lines": 0
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "attorney-generals-department",
@@ -138,10 +138,10 @@
       "document": {
         "doc_id": "t-artificial-intelligence-transparency-statement-ca21c31c",
         "label": "Attorney-General's Department",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3926,
+        "fetch_ms": 122504,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -152,12 +152,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-law-reform-commission",
@@ -171,20 +171,20 @@
       "document": {
         "doc_id": "corporate-information-ai-transparency-statement-488ceca7",
         "label": "Australian Law Reform Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 263,
+        "fetch_ms": 970,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "c005ddbf2adf63b4cff8489e6593e142d22abf563e65316fb7467c75b0d0b8de",
         "length": 5715,
         "etag": null,
-        "last_modified": "Sun, 13 Dec 2026 12:54:33 GMT",
+        "last_modified": "Mon, 14 Dec 2026 13:39:54 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -203,10 +203,10 @@
       "document": {
         "doc_id": "about-corporate-information-ai-statement-eabf187d",
         "label": "Federal Court of Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": null,
-        "fetch_ms": 4228,
+        "fetch_ms": 2453,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -219,7 +219,7 @@
         "last_modified": null,
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_changed": "2026-10-02T15:08:30.234254+10:00"
       },
       "status": "ok"
@@ -236,10 +236,10 @@
       "document": {
         "doc_id": "ai-transparency-statement-d82532f5",
         "label": "National Anti-Corruption Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4637,
+        "fetch_ms": 122692,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -250,8 +250,8 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 18,
@@ -259,7 +259,7 @@
         "cosmetic_lines": 1,
         "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "office-of-parliamentary-counsel",
@@ -273,10 +273,10 @@
       "document": {
         "doc_id": "corporate-reporting-corporate-reporting-48a856ea",
         "label": "Office of Parliamentary Counsel",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3233,
+        "fetch_ms": 122707,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -287,16 +287,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 5,
         "diff_removed": 8,
         "cosmetic_lines": 0,
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "office-of-the-australian-information-commissioner",
@@ -310,10 +310,10 @@
       "document": {
         "doc_id": "orate-information-oaic-ai-transparency-statement-324e4db8",
         "label": "Office of the Australian Information Commissioner",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 51,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 52,
         "http_status": null,
-        "fetch_ms": 3828,
+        "fetch_ms": 3578,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -343,15 +343,15 @@
       "document": {
         "doc_id": "about-ai-transparency-statement-e7edbff6",
         "label": "Office of the Commonwealth Ombudsman",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3203,
+        "fetch_ms": 2358,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
-        "status": "analysis_pending",
-        "last_error": "",
+        "status": "suspect_scrape",
+        "last_error": "too_short: 335 chars is below the 500 char minimum",
         "suspect_length": 335,
         "hash": "ccc26b854bbe01fe4c7b8852e55b83ad9dd21f9586e3cc3a8106b7dfc7e02071",
         "length": 4712,
@@ -366,7 +366,7 @@
         "diff_removed": 1,
         "cosmetic_lines": 0
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "office-of-the-director-of-public-prosecutions",
@@ -380,10 +380,10 @@
       "document": {
         "doc_id": "about-us-ai-transparency-statement-6f925fbe",
         "label": "Office of the Director of Public Prosecutions",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 3,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 4,
         "http_status": null,
-        "fetch_ms": 15208,
+        "fetch_ms": 122345,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -394,10 +394,10 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-11T00:01:56.195359+10:00",
-        "last_error": "grew: 7954 chars is 298% of the stored 2669 chars, above the 250% ceiling",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
         "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 7954
+        "suspect_length": 68
       },
       "status": "failing"
     },
@@ -413,10 +413,10 @@
       "document": {
         "doc_id": "resources-reporting-and-accountability-726aad48",
         "label": "Office of the Inspector-General of Intelligence and Security",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2833,
+        "fetch_ms": 19997,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -427,16 +427,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 6,
         "diff_removed": 5,
         "cosmetic_lines": 4,
-        "suspect_length": 471
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "office-of-the-special-investigator",
@@ -450,10 +450,10 @@
       "document": {
         "doc_id": "ible-use-ai-government-ai-transparency-statement-26c35e57",
         "label": "Office of the Special Investigator",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4871,
+        "fetch_ms": 122633,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -464,12 +464,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-energy-regulator",
@@ -483,10 +483,10 @@
       "document": {
         "doc_id": "s-artificial-intelligence-transparency-statement-f2af0cc4",
         "label": "Australian Energy Regulator",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2390,
+        "fetch_ms": 122594,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -497,16 +497,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 1,
         "diff_removed": 9,
         "cosmetic_lines": 0,
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "bureau-of-meteorology",
@@ -520,23 +520,23 @@
       "document": {
         "doc_id": "nce-and-accountability-commitments-and-reporting-7d0c2162",
         "label": "Bureau of Meteorology",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
-        "http_status": 304,
-        "fetch_ms": 272,
+        "http_status": 200,
+        "fetch_ms": 500,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "1e690c74fe44013fe56e5bb2d27f3d2ae7b671cbfacec71e8c932c62e9212d30",
         "length": 884,
-        "etag": "W/\"1796802321\"",
-        "last_modified": "Wed, 09 Dec 2026 07:45:21 GMT",
+        "etag": "W/\"1797229370\"",
+        "last_modified": "Mon, 14 Dec 2026 06:22:50 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
-        "status": "not_modified",
-        "last_changed": "2026-12-09T20:48:38.392954+10:00",
+        "status": "analysis_pending",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 2,
         "diff_removed": 1,
@@ -556,20 +556,20 @@
       "document": {
         "doc_id": "s-artificial-intelligence-transparency-statement-23e888aa",
         "label": "Clean Energy Regulator",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 225,
+        "fetch_ms": 485,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "74b261c7ae41d053d615bb7dd904b25ad776b4f095b74ff197afa146c467ec6f",
         "length": 8985,
-        "etag": "\"1797145940\"",
-        "last_modified": "Sun, 13 Dec 2026 07:12:20 GMT",
+        "etag": "\"1797248972\"",
+        "last_modified": "Mon, 14 Dec 2026 11:49:32 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -588,10 +588,10 @@
       "document": {
         "doc_id": "artificial-intelligence-transparency-statement-44f81863",
         "label": "Climate Change Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 16967,
+        "fetch_ms": 2536,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -602,8 +602,8 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "suspect_length": 472,
         "previous_hashes": null,
@@ -611,7 +611,7 @@
         "diff_removed": 6,
         "cosmetic_lines": 0
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-climate-change-energy-the-environment-and-water",
@@ -625,10 +625,10 @@
       "document": {
         "doc_id": "nformation-public-data-ai-transparency-statement-01ef7b56",
         "label": "Department of Climate Change, Energy, the Environment and Water",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3878,
+        "fetch_ms": 122032,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -639,12 +639,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "great-barrier-reef-marine-park-authority",
@@ -653,15 +653,15 @@
       "obligation": "mandatory",
       "url": "https://www2.gbrmpa.gov.au/artificial-intelligence-ai-transparency-statement",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-11-01",
+      "statement_date": "2025-11-01",
       "last_change": null,
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-9bf719cd",
         "label": "Great Barrier Reef Marine Park Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3346,
+        "fetch_ms": 122435,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -672,8 +672,8 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 5,
@@ -681,7 +681,7 @@
         "cosmetic_lines": 0,
         "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-research-council",
@@ -695,10 +695,10 @@
       "document": {
         "doc_id": "arc-arc-strategies-and-policies-ai-transparency-f0ec682a",
         "label": "Australian Research Council",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 15399,
+        "fetch_ms": 2590,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -709,12 +709,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-education",
@@ -723,15 +723,15 @@
       "obligation": "mandatory",
       "url": "https://www.education.gov.au/about-department/corporate-reporting/artificial-intelligence-ai-transparency-statement",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-10-01",
+      "statement_date": "2026-05-05",
       "last_change": null,
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-4f532692",
         "label": "Department of Education",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3825,
+        "fetch_ms": 2551,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -742,16 +742,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 54,
         "diff_removed": 28,
         "cosmetic_lines": 0,
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "tertiary-education-quality-and-standards-agency",
@@ -765,10 +765,10 @@
       "document": {
         "doc_id": "ing-and-accountability-ai-transparency-statement-ae597dad",
         "label": "Tertiary Education Quality and Standards Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2806,
+        "fetch_ms": 1982,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-12T00:37:02.062812+10:00",
@@ -779,12 +779,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "asbestos-and-silica-safety-and-eradication-agency",
@@ -798,10 +798,10 @@
       "document": {
         "doc_id": "ai-transparency-statement-6e7066b4",
         "label": "Asbestos and Silica Safety and Eradication Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3625,
+        "fetch_ms": 122015,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -812,12 +812,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-skills-quality-authority-national-vocational-education-and-training-r",
@@ -831,10 +831,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-97e46c2f",
         "label": "Australian Skills Quality Authority (National Vocational Education and Training Regulator)",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 8728,
+        "fetch_ms": 2231,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-12T00:37:02.062812+10:00",
@@ -845,12 +845,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 471
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-employment-and-workplace-relations",
@@ -864,10 +864,10 @@
       "document": {
         "doc_id": "rporate-reporting-dewr-ai-transparency-statement-94715064",
         "label": "Department of Employment and Workplace Relations",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 15540,
+        "fetch_ms": 2349,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -878,12 +878,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 471 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 471
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "fair-work-commission",
@@ -897,10 +897,10 @@
       "document": {
         "doc_id": "s-artificial-intelligence-transparency-statement-ce22ae72",
         "label": "Fair Work Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 8,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 9,
         "http_status": null,
-        "fetch_ms": 2773,
+        "fetch_ms": 1880,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-05T17:07:12.127934+10:00",
@@ -934,10 +934,10 @@
       "document": {
         "doc_id": "responsible-use-of-ai-ai-transparency-statement-d6c51f36",
         "label": "Office of the Fair Work Ombudsman",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 16000,
+        "fetch_ms": 2644,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -948,12 +948,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "safe-work-australia",
@@ -967,10 +967,10 @@
       "document": {
         "doc_id": "ications-and-resources-ai-transparency-statement-dd02caaa",
         "label": "Safe Work Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 5245,
+        "fetch_ms": 2615,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -981,12 +981,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "seafarers-safety-rehabilitation-and-compensation-authority",
@@ -1000,10 +1000,10 @@
       "document": {
         "doc_id": "corporate-publications-ai-transparency-statement-8f8d20a9",
         "label": "Seafarers Safety, Rehabilitation and Compensation Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 16908,
+        "fetch_ms": 121711,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -1014,12 +1014,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-electoral-commission",
@@ -1033,23 +1033,23 @@
       "document": {
         "doc_id": "ications-files-aec-ai-transparency-statement-pdf-f5e7fb20",
         "label": "Australian Electoral Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 2935,
-        "route": "archive",
-        "archived_at": "2026-12-12T07:36:34+00:00",
+        "fetch_ms": 459,
+        "route": "plain",
+        "archived_at": null,
         "plain_blocked_at": null,
         "hash": "2a8e0e79b53b2d081d3d62394ef1255bc39e479bc791260ae49a1112a1f6af64",
         "length": 7794,
-        "etag": null,
-        "last_modified": null,
+        "etag": "W/\"807a6c16689dd1:0\"",
+        "last_modified": "Fri, 11 Dec 2026 00:25:13 GMT",
         "extractor": "pypdf",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 59,
         "diff_removed": 42,
@@ -1069,10 +1069,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-5a1775cf",
         "label": "Department of Finance",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3773,
+        "fetch_ms": 2549,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -1083,16 +1083,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 471 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
-        "suspect_length": 472,
+        "suspect_length": 471,
         "previous_hashes": null,
         "diff_added": 20,
         "diff_removed": 16,
         "cosmetic_lines": 4
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "digital-transformation-agency",
@@ -1106,10 +1106,10 @@
       "document": {
         "doc_id": "ai-transparency-statement-dac6a097",
         "label": "Digital Transformation Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2641,
+        "fetch_ms": 2176,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -1120,12 +1120,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "future-fund-management-agency",
@@ -1139,10 +1139,10 @@
       "document": {
         "doc_id": "nformation-parliamentary-and-statutory-reporting-8bd22a6d",
         "label": "Future Fund Management Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 1397,
+        "fetch_ms": 1394,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -1152,7 +1152,7 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -1171,16 +1171,16 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-87c9078c",
         "label": "Independent Parliamentary Expenses Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 79,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 80,
         "http_status": null,
-        "fetch_ms": 3131,
+        "fetch_ms": 2428,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-12T00:37:02.062812+10:00",
         "status": "suspect_scrape",
-        "last_error": "too_short: 325 chars is below the 500 char minimum",
-        "suspect_length": 325
+        "last_error": "too_short: 471 chars is below the 500 char minimum",
+        "suspect_length": 471
       },
       "status": "failing"
     },
@@ -1196,16 +1196,16 @@
       "document": {
         "doc_id": "s-artificial-intelligence-transparency-statement-efb8f501",
         "label": "Parliamentary Workplace Support Service",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 79,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 80,
         "http_status": null,
-        "fetch_ms": 3117,
+        "fetch_ms": 2450,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-12T00:37:02.062812+10:00",
         "status": "suspect_scrape",
-        "last_error": "too_short: 426 chars is below the 500 char minimum",
-        "suspect_length": 426
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "suspect_length": 472
       },
       "status": "failing"
     },
@@ -1221,10 +1221,10 @@
       "document": {
         "doc_id": "d-artificial-intelligence-transparency-statement-c1715a24",
         "label": "Services Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3877,
+        "fetch_ms": 122226,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -1235,12 +1235,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 220
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-centre-for-international-agricultural-research",
@@ -1254,10 +1254,10 @@
       "document": {
         "doc_id": "artificial-intelligence-1c654975",
         "label": "Australian Centre for International Agricultural Research",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 12,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 13,
         "http_status": null,
-        "fetch_ms": 3354,
+        "fetch_ms": 2633,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-12T00:37:02.062812+10:00",
@@ -1287,10 +1287,10 @@
       "document": {
         "doc_id": "en-site-information-ai-transparency-a3b78595",
         "label": "Australian Trade and Investment Commission (Austrade)",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3422,
+        "fetch_ms": 60231,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -1301,16 +1301,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 13,
         "diff_removed": 5,
         "cosmetic_lines": 0,
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-foreign-affairs-and-trade",
@@ -1324,10 +1324,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-d193d664",
         "label": "Department of Foreign Affairs and Trade",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 15399,
+        "fetch_ms": 122072,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -1338,12 +1338,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "aged-care-quality-and-safety-commission",
@@ -1357,10 +1357,10 @@
       "document": {
         "doc_id": "us-corporate-documents-ai-transparency-statement-60f7a2f6",
         "label": "Aged Care Quality and Safety Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 5165,
+        "fetch_ms": 122270,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -1371,12 +1371,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-centre-for-disease-control",
@@ -1390,10 +1390,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-d081a03b",
         "label": "Australian Centre for Disease Control",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3057,
+        "fetch_ms": 1536,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -1404,12 +1404,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 471 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 471
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-radiation-protection-and-nuclear-safety-agency",
@@ -1423,10 +1423,10 @@
       "document": {
         "doc_id": "s-artificial-intelligence-transparency-statement-9091caba",
         "label": "Australian Radiation Protection and Nuclear Safety Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2628,
+        "fetch_ms": 2098,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -1437,12 +1437,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "cancer-australia",
@@ -1456,10 +1456,10 @@
       "document": {
         "doc_id": "about-us-accountability-and-reporting-8fd9ae7f",
         "label": "Cancer Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3226,
+        "fetch_ms": 1864,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -1470,16 +1470,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 471 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 7,
         "diff_removed": 0,
         "cosmetic_lines": 0,
-        "suspect_length": 472
+        "suspect_length": 471
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-health-disability-and-ageing",
@@ -1493,10 +1493,10 @@
       "document": {
         "doc_id": "orting-our-commitments-ai-transparency-statement-384fa66d",
         "label": "Department of Health, Disability and Ageing",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3519,
+        "fetch_ms": 121885,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -1507,12 +1507,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "ndis-quality-and-safeguards-commission",
@@ -1521,15 +1521,15 @@
       "obligation": "mandatory",
       "url": "https://www.ndiscommission.gov.au/about-us/corporate-reports/ai-statement",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-12-02",
+      "statement_date": "2026-02-01",
       "last_change": null,
       "document": {
         "doc_id": "about-us-corporate-reports-ai-statement-6ace103a",
         "label": "NDIS Quality and Safeguards Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4326,
+        "fetch_ms": 2043,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -1540,8 +1540,8 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "suspect_length": 472,
         "previous_hashes": null,
@@ -1549,7 +1549,7 @@
         "diff_removed": 48,
         "cosmetic_lines": 0
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-blood-authority",
@@ -1563,10 +1563,10 @@
       "document": {
         "doc_id": "nbas-ai-transparency-statement-fc767a64",
         "label": "National Blood Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3075,
+        "fetch_ms": 2280,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -1577,12 +1577,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-health-funding-body",
@@ -1596,10 +1596,10 @@
       "document": {
         "doc_id": "s-corporate-governance-ai-transparency-statement-d380700c",
         "label": "National Health Funding Body",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3732,
+        "fetch_ms": 1846,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -1610,8 +1610,8 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "suspect_length": 472,
         "previous_hashes": null,
@@ -1619,7 +1619,7 @@
         "diff_removed": 2,
         "cosmetic_lines": 0
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-health-and-medical-research-council",
@@ -1633,10 +1633,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-b08b5592",
         "label": "National Health and Medical Research Council",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3254,
+        "fetch_ms": 49405,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -1647,16 +1647,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 51,
         "diff_removed": 11,
         "cosmetic_lines": 0,
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "office-of-the-inspector-general-of-aged-care",
@@ -1670,10 +1670,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-1876e39b",
         "label": "Office of the Inspector-General of Aged Care",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4471,
+        "fetch_ms": 2918,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -1684,12 +1684,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "organ-and-tissue-authority",
@@ -1703,10 +1703,10 @@
       "document": {
         "doc_id": "ai-transparency-statement-b69c6bca",
         "label": "Organ and Tissue Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4978,
+        "fetch_ms": 2443,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -1717,12 +1717,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "professional-services-review",
@@ -1736,10 +1736,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-d1f3e256",
         "label": "Professional Services Review",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 15246,
+        "fetch_ms": 2661,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -1750,12 +1750,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-federal-police",
@@ -1769,23 +1769,23 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-c425efdd",
         "label": "Australian Federal Police",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 964,
+        "fetch_ms": 545,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "4cbe4b9eff8b9c78df6e9352ae2aa17cf7514aeeeb43fc93b5976b08e799b689",
         "length": 11278,
-        "etag": "W/\"1797166733\"",
-        "last_modified": "Sun, 13 Dec 2026 12:58:53 GMT",
+        "etag": "W/\"1797256816\"",
+        "last_modified": "Mon, 14 Dec 2026 14:00:16 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 35,
         "diff_removed": 39,
@@ -1805,10 +1805,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-b83c0135",
         "label": "Australian Institute of Criminology",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3543,
+        "fetch_ms": 122395,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -1819,12 +1819,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-transaction-reports-and-analysis-centre-austrac",
@@ -1838,10 +1838,10 @@
       "document": {
         "doc_id": "and-accountability-our-ai-transparency-statement-606b6b03",
         "label": "Australian Transaction Reports and Analysis Centre (AUSTRAC)",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4041,
+        "fetch_ms": 2610,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -1852,16 +1852,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 2,
         "diff_removed": 2,
         "cosmetic_lines": 0,
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-home-affairs",
@@ -1875,13 +1875,13 @@
       "document": {
         "doc_id": "s-our-service-charters-ai-transparency-statement-2ea23f09",
         "label": "Department of Home Affairs",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
-        "http_status": 200,
-        "fetch_ms": 721,
-        "route": "plain",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
+        "http_status": null,
+        "fetch_ms": 2134,
+        "route": "render",
         "archived_at": null,
-        "plain_blocked_at": null,
+        "plain_blocked_at": "2026-12-14T23:35:43.502419+10:00",
         "hash": "5f659a66274a586a7b96e9b9b57e23685eab967dbe0e450d76beb0992b4eb38b",
         "length": 877,
         "etag": null,
@@ -1889,12 +1889,12 @@
         "extractor": "trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "block_page: matched failure signature 'Access denied'",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 2570
+        "suspect_length": 309
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-emergency-management-agency",
@@ -1903,15 +1903,15 @@
       "obligation": "mandatory",
       "url": "https://www.nema.gov.au/about-us/privacy-disclosures",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-11-09",
+      "statement_date": "2025-09-18",
       "last_change": null,
       "document": {
         "doc_id": "about-us-privacy-disclosures-02fd5b41",
         "label": "National Emergency Management Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4053,
+        "fetch_ms": 122386,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -1922,16 +1922,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 19,
         "diff_removed": 20,
         "cosmetic_lines": 0,
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-industry-science-and-resources",
@@ -1945,10 +1945,10 @@
       "document": {
         "doc_id": "s-artificial-intelligence-transparency-statement-ebe3492a",
         "label": "Department of Industry, Science and Resources",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3065,
+        "fetch_ms": 2665,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -1959,12 +1959,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "geoscience-australia",
@@ -1978,10 +1978,10 @@
       "document": {
         "doc_id": "ut-corporate-documents-ai-transparency-statement-32df0de2",
         "label": "Geoscience Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 824,
+        "fetch_ms": 751,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -1991,10 +1991,10 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 5,
         "diff_removed": 4,
@@ -2014,10 +2014,10 @@
       "document": {
         "doc_id": "about-us-accountability-and-reporting-90b98f1f",
         "label": "IP Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": null,
-        "fetch_ms": 3933,
+        "fetch_ms": 4784,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-07T17:29:57.747333+10:00",
@@ -2027,10 +2027,10 @@
         "last_modified": null,
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 3,
         "diff_removed": 8,
@@ -2050,10 +2050,10 @@
       "document": {
         "doc_id": "artificial-intelligence-transparency-statement-d9a594cd",
         "label": "Net Zero Economy Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 5626,
+        "fetch_ms": 3068,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -2064,12 +2064,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 471 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 471
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-communications-and-media-authority",
@@ -2083,10 +2083,10 @@
       "document": {
         "doc_id": "planning-and-priorities-cf220453",
         "label": "Australian Communications and Media Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 16945,
+        "fetch_ms": 2095,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -2097,16 +2097,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 11,
         "diff_removed": 2,
         "cosmetic_lines": 0,
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-transport-safety-bureau",
@@ -2120,10 +2120,10 @@
       "document": {
         "doc_id": "ai-transparency-statement-852362a2",
         "label": "Australian Transport Safety Bureau",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3120,
+        "fetch_ms": 2509,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2134,12 +2134,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 471 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 471
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-infrastructure-transport-regional-development-communications-and-t",
@@ -2153,10 +2153,10 @@
       "document": {
         "doc_id": "s-artificial-intelligence-transparency-statement-4eb4efd8",
         "label": "Department of Infrastructure, Transport, Regional Development, Communications and the Arts",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2711,
+        "fetch_ms": 121916,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2167,12 +2167,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-archives-of-australia",
@@ -2186,10 +2186,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-744b0584",
         "label": "National Archives of Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3858,
+        "fetch_ms": 2512,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -2200,12 +2200,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-capital-authority",
@@ -2219,10 +2219,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-d313ffa2",
         "label": "National Capital Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3643,
+        "fetch_ms": 122182,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -2233,12 +2233,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "sport-integrity-australia",
@@ -2252,10 +2252,10 @@
       "document": {
         "doc_id": "about-us-corporate-governance-ai-transparency-554d1f94",
         "label": "Sport Integrity Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4049,
+        "fetch_ms": 2262,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2266,12 +2266,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 470 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 470
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-parliamentary-services",
@@ -2280,15 +2280,15 @@
       "obligation": "mandatory",
       "url": "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Department_of_Parliamentary_Services/Publications/AI_Transparency_Statement",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-02-13",
+      "statement_date": "2026-12-14",
       "last_change": null,
       "document": {
         "doc_id": "services-publications-ai-transparency-statement-250157a8",
         "label": "Department of Parliamentary Services",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 2298,
+        "fetch_ms": 1723,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -2298,11 +2298,15 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
-        "status": "unchanged",
-        "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 478
+        "status": "analysis_pending",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
+        "suspect_length": 478,
+        "previous_hashes": null,
+        "diff_added": 1,
+        "diff_removed": 1,
+        "cosmetic_lines": 0
       },
       "status": "ok"
     },
@@ -2318,10 +2322,10 @@
       "document": {
         "doc_id": "ments-department-of-the-house-of-representatives-00bea393",
         "label": "Department of the House of Representatives",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 1235,
+        "fetch_ms": 1388,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -2331,7 +2335,7 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
@@ -2351,10 +2355,10 @@
       "document": {
         "doc_id": "tability-and-reporting-ai-transparency-statement-15c82f40",
         "label": "Department of the Senate",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 1170,
+        "fetch_ms": 1330,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -2364,7 +2368,7 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -2383,10 +2387,10 @@
       "document": {
         "doc_id": "nformation-and-privacy-ai-transparency-statement-8940d9a1",
         "label": "Parliamentary Budget Office",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4608,
+        "fetch_ms": 1766,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2397,12 +2401,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 470 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 470
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-national-audit-office",
@@ -2416,10 +2420,10 @@
       "document": {
         "doc_id": "s-artificial-intelligence-transparency-statement-bf8a55f1",
         "label": "Australian National Audit Office",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3775,
+        "fetch_ms": 1990,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-12T00:37:02.062812+10:00",
@@ -2430,12 +2434,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-public-service-commission",
@@ -2449,10 +2453,10 @@
       "document": {
         "doc_id": "lity-and-reporting-transparent-use-ai-commission-409628f6",
         "label": "Australian Public Service Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 15297,
+        "fetch_ms": 122357,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -2463,12 +2467,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-the-prime-minister-and-cabinet",
@@ -2482,10 +2486,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-1300329f",
         "label": "Department of the Prime Minister and Cabinet",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": null,
-        "fetch_ms": 5664,
+        "fetch_ms": 4576,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2495,7 +2499,7 @@
         "last_modified": null,
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -2514,10 +2518,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-9c4d665e",
         "label": "National Indigenous Australians Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 1212,
+        "fetch_ms": 1453,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -2527,7 +2531,7 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -2546,10 +2550,10 @@
       "document": {
         "doc_id": "governor-general-transparency-and-accountability-fb566ca5",
         "label": "Office of the Official Secretary to the Governor-General",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3317,
+        "fetch_ms": 1820,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -2560,8 +2564,8 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 5,
@@ -2569,7 +2573,7 @@
         "cosmetic_lines": 0,
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "workplace-gender-equality-agency",
@@ -2583,10 +2587,10 @@
       "document": {
         "doc_id": "about-governance-ai-transparency-statement-89b5e700",
         "label": "Workplace Gender Equality Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": null,
-        "fetch_ms": 3456,
+        "fetch_ms": 3350,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2596,7 +2600,7 @@
         "last_modified": "Mon, 07 Dec 2026 07:33:08 GMT",
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
@@ -2616,10 +2620,10 @@
       "document": {
         "doc_id": "main-policies-ai-transparency-statement-afd42ad1",
         "label": "Australian Institute of Family Studies",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 79,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 80,
         "http_status": null,
-        "fetch_ms": 3162,
+        "fetch_ms": 2464,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -2636,15 +2640,15 @@
       "obligation": "mandatory",
       "url": "https://www.dss.gov.au/doing-business-us/corporate-policies/artificial-intelligence-ai-transparency-statement",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-12-07",
+      "statement_date": "2026-12-01",
       "last_change": null,
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-74033e81",
         "label": "Department of Social Services",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4424,
+        "fetch_ms": 2368,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2655,16 +2659,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 30,
         "diff_removed": 34,
         "cosmetic_lines": 0,
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "domestic-family-and-sexual-violence-commission",
@@ -2678,10 +2682,10 @@
       "document": {
         "doc_id": "resources-our-ai-transparency-statement-ace7133b",
         "label": "Domestic, Family and Sexual Violence Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4335,
+        "fetch_ms": 122488,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-12T00:37:02.062812+10:00",
@@ -2692,12 +2696,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-commission-for-aboriginal-and-torres-strait-islander-children-and-young",
@@ -2711,10 +2715,10 @@
       "document": {
         "doc_id": "ds-national-commission-ai-transparency-statement-18d254c6",
         "label": "National Commission for Aboriginal and Torres Strait Islander Children and Young People",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 5139,
+        "fetch_ms": 122049,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -2725,12 +2729,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-bureau-of-statistics",
@@ -2744,20 +2748,20 @@
       "document": {
         "doc_id": "legislation-and-policy-ai-transparency-statement-a4bab6ec",
         "label": "Australian Bureau of Statistics",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 198,
+        "fetch_ms": 294,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "bc683d26e23229f731fa42640b4c2f75afd592b77bac1b97c171ca7afe3393d4",
         "length": 3721,
-        "etag": "W/\"1796970998\"",
-        "last_modified": "Fri, 11 Dec 2026 06:36:38 GMT",
+        "etag": "W/\"1797234197\"",
+        "last_modified": "Mon, 14 Dec 2026 07:43:17 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -2776,10 +2780,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-7d34c66f",
         "label": "Australian Competition and Consumer Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 12,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 13,
         "http_status": null,
-        "fetch_ms": 2528,
+        "fetch_ms": 2194,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2793,7 +2797,7 @@
         "last_error": "block_page: matched failure signature 'Access denied'",
         "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 301
+        "suspect_length": 299
       },
       "status": "failing"
     },
@@ -2809,10 +2813,10 @@
       "document": {
         "doc_id": "tability-and-reporting-ai-transparency-statement-0bd7e09d",
         "label": "Australian Financial Security Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3409,
+        "fetch_ms": 2024,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -2823,12 +2827,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-office-of-financial-management",
@@ -2842,10 +2846,10 @@
       "document": {
         "doc_id": "g-artificial-intelligence-transparency-statement-52db42ba",
         "label": "Australian Office of Financial Management",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3123,
+        "fetch_ms": 2487,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -2856,12 +2860,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-prudential-regulation-authority",
@@ -2875,20 +2879,20 @@
       "document": {
         "doc_id": "apras-ai-transparency-statement-14d89dde",
         "label": "Australian Prudential Regulation Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 416,
+        "fetch_ms": 277,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "d15cc2af21d046a3bf42461f9a357a15a0f36f12b9498e2744e2afc6fc843a15",
         "length": 2486,
-        "etag": "\"1797160010\"",
-        "last_modified": "Sun, 13 Dec 2026 11:06:50 GMT",
+        "etag": "\"1797253435\"",
+        "last_modified": "Mon, 14 Dec 2026 13:03:55 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -2907,10 +2911,10 @@
       "document": {
         "doc_id": "g-artificial-intelligence-transparency-statement-a1e5e8a3",
         "label": "Australian Securities and Investments Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 2104,
+        "fetch_ms": 2030,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -2920,7 +2924,7 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -2939,10 +2943,10 @@
       "document": {
         "doc_id": "mation-and-privacy-ato-ai-transparency-statement-7fc40ce3",
         "label": "Australian Taxation Office",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": null,
-        "fetch_ms": 3116,
+        "fetch_ms": 3686,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -2952,10 +2956,10 @@
         "last_modified": null,
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 5,
         "diff_removed": 0,
@@ -2970,15 +2974,15 @@
       "obligation": "mandatory",
       "url": "https://www.cgc.gov.au/about-us/accountability-and-reporting/artificial-intelligence-transparency-statement",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-12-01",
+      "statement_date": "2026-08-01",
       "last_change": null,
       "document": {
         "doc_id": "g-artificial-intelligence-transparency-statement-4d3028ae",
         "label": "Commonwealth Grants Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2600,
+        "fetch_ms": 2868,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -2989,8 +2993,8 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "suspect_length": 472,
         "previous_hashes": null,
@@ -2998,7 +3002,7 @@
         "diff_removed": 10,
         "cosmetic_lines": 0
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-the-treasury",
@@ -3012,22 +3016,22 @@
       "document": {
         "doc_id": "countability-reporting-ai-transparency-statement-6c91ea34",
         "label": "Department of the Treasury",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
-        "http_status": 304,
-        "fetch_ms": 438,
+        "http_status": 200,
+        "fetch_ms": 639,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "d9960811300b33c27509480903a1691075d82f2d08b31986f1c62c9693bc737e",
         "length": 2568,
-        "etag": "\"1796963657-gzip\"",
-        "last_modified": "Fri, 11 Dec 2026 04:34:17 GMT",
+        "etag": "\"1797226668-gzip\"",
+        "last_modified": "Mon, 14 Dec 2026 05:37:48 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
-        "status": "not_modified",
+        "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
       },
       "status": "ok"
@@ -3044,20 +3048,20 @@
       "document": {
         "doc_id": "about-us-corporate-information-a97dc993",
         "label": "Inspector-General of Taxation",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 1132,
+        "fetch_ms": 1177,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "3b6b4aa1c0580c06a49b0af858acdf34dfeb0ae2b46eac168a7a1892dda8e108",
         "length": 3240,
         "etag": null,
-        "last_modified": "Sun, 13 Dec 2026 13:01:13 GMT",
+        "last_modified": "Mon, 14 Dec 2026 14:25:02 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-11-01T15:32:59.429242+10:00",
@@ -3081,23 +3085,23 @@
       "document": {
         "doc_id": "about-statutory-and-required-reporting-68be57c4",
         "label": "National Competition Council",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 1634,
+        "fetch_ms": 2574,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "1852bb7b8f8aa389fac7da1bfb89cb270b4fd89b45123b32ba86d59ef1532232",
         "length": 9468,
         "etag": null,
-        "last_modified": "Sun, 13 Dec 2026 13:01:14 GMT",
+        "last_modified": "Mon, 14 Dec 2026 14:25:04 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 6,
         "diff_removed": 5,
@@ -3118,10 +3122,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-0d5a6508",
         "label": "Office of the Auditing and Assurance Standards Board",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 1743,
+        "fetch_ms": 1155,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -3131,10 +3135,10 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 1,
         "diff_removed": 3,
@@ -3154,10 +3158,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-5e363fb2",
         "label": "Office of the Australian Accounting Standards Board",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 1,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 2,
         "http_status": null,
-        "fetch_ms": 3139,
+        "fetch_ms": 3290,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T00:26:08.565973+10:00",
@@ -3168,14 +3172,14 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T00:26:08.565973+10:00",
-        "last_error": "too_short: 63 chars is below the 500 char minimum",
+        "last_error": "too_short: 456 chars is below the 500 char minimum",
         "status": "suspect_scrape",
         "last_changed": "2026-12-13T00:26:08.565973+10:00",
         "previous_hashes": null,
         "diff_added": 27,
         "diff_removed": 28,
         "cosmetic_lines": 0,
-        "suspect_length": 63
+        "suspect_length": 456
       },
       "status": "degraded"
     },
@@ -3191,22 +3195,22 @@
       "document": {
         "doc_id": "ai-transparency-1b260034",
         "label": "Productivity Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
-        "http_status": 304,
-        "fetch_ms": 87,
+        "http_status": 200,
+        "fetch_ms": 381,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "126bfc76eef8beed2f768d5708226681ad44a3c30949229685d9b4f0c936863e",
         "length": 3838,
-        "etag": "\"24jvsqzfja2kqj\"",
+        "etag": "W/\"15h5k161dzg2kqj\"",
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
-        "status": "not_modified",
+        "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
       },
       "status": "ok"
@@ -3223,10 +3227,10 @@
       "document": {
         "doc_id": "al-australian-mint-ai-transparency-statement-pdf-82911589",
         "label": "Royal Australian Mint",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 304,
-        "fetch_ms": 325,
+        "fetch_ms": 508,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -3236,7 +3240,7 @@
         "last_modified": "Tue, 31 Mar 2026 03:42:37 GMT",
         "extractor": "pypdf",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "not_modified",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -3255,20 +3259,20 @@
       "document": {
         "doc_id": "legal-ai-transparency-statement-448d27ab",
         "label": "AgriFutures Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 2110,
+        "fetch_ms": 826,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "809dd03c75f7013f5aa9f5641af965431571b910d75bfcb0692a270223b15e10",
         "length": 7169,
-        "etag": "\"379152-1797166881;gz\"",
+        "etag": "\"403124-1797258096;gz\"",
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -3287,26 +3291,26 @@
       "document": {
         "doc_id": "tability-and-reporting-ai-transparency-statement-c98c5478",
         "label": "Murray-Darling Basin Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 8,
-        "http_status": 202,
-        "fetch_ms": 226,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 0,
+        "http_status": 200,
+        "fetch_ms": 2336,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
-        "status": "suspect_scrape",
-        "last_error": "too_short: 157 chars is below the 500 char minimum",
+        "status": "unchanged",
+        "last_error": "",
         "suspect_length": 157,
         "hash": "86a5eecb31adbec76c59a863a3900dfcdfce1d72f9d93fa941171ba751f3277d",
         "length": 3160,
-        "etag": "\"1796350382\"",
-        "last_modified": "Fri, 04 Dec 2026 02:13:02 GMT",
+        "etag": "\"1797258311\"",
+        "last_modified": "Mon, 14 Dec 2026 14:25:11 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-05T17:07:12.127934+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_changed": "2026-11-19T16:57:40.973956+10:00"
       },
-      "status": "failing"
+      "status": "ok"
     },
     {
       "id": "defence-housing-australia",
@@ -3320,10 +3324,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-545a9a67",
         "label": "Defence Housing Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4623,
+        "fetch_ms": 1756,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-12T00:37:02.062812+10:00",
@@ -3334,12 +3338,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "defence-and-veterans-service-commission",
@@ -3353,10 +3357,10 @@
       "document": {
         "doc_id": "tability-and-reporting-ai-transparency-statement-3df5e8ad",
         "label": "Defence and Veterans Service Commission",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 16983,
+        "fetch_ms": 122377,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-13T22:54:06.243135+10:00",
@@ -3367,12 +3371,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "department-of-veterans-affairs",
@@ -3386,10 +3390,10 @@
       "document": {
         "doc_id": "rtificial-intelligence-ai-transparency-statement-91416c59",
         "label": "Department of Veterans' Affairs",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3800,
+        "fetch_ms": 122375,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -3400,16 +3404,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 26,
         "diff_removed": 20,
         "cosmetic_lines": 0,
-        "suspect_length": 472
+        "suspect_length": 68
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "comcare",
@@ -3423,10 +3427,10 @@
       "document": {
         "doc_id": "corporate-publications-ai-transparency-statement-61e0b949",
         "label": "Comcare",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 2743,
+        "fetch_ms": 1968,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -3437,12 +3441,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "jobs-and-skills-australia",
@@ -3456,10 +3460,10 @@
       "document": {
         "doc_id": "ai-transparency-statement-36b1c9ea",
         "label": "Jobs and Skills Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 4498,
+        "fetch_ms": 2067,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-08T20:38:10.415195+10:00",
@@ -3470,12 +3474,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-digital-health-agency",
@@ -3489,10 +3493,10 @@
       "document": {
         "doc_id": "g-artificial-intelligence-transparency-statement-08866cf4",
         "label": "Australian Digital Health Agency",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3104,
+        "fetch_ms": 2267,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-11T00:01:56.195359+10:00",
@@ -3503,16 +3507,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 470 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
         "previous_hashes": null,
         "diff_added": 2,
         "diff_removed": 0,
         "cosmetic_lines": 0,
-        "suspect_length": 68
+        "suspect_length": 470
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-institute-of-health-and-welfare",
@@ -3526,10 +3530,10 @@
       "document": {
         "doc_id": "bout-us-our-governance-ai-transparency-statement-69c03113",
         "label": "Australian Institute of Health and Welfare",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 79,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 80,
         "http_status": null,
-        "fetch_ms": 2462,
+        "fetch_ms": 1803,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -3551,10 +3555,10 @@
       "document": {
         "doc_id": "corporate-information-ai-transparency-statement-98bf7d67",
         "label": "Food Standards Australia New Zealand",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 37,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 38,
         "http_status": 200,
-        "fetch_ms": 800,
+        "fetch_ms": 464,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -3588,10 +3592,10 @@
       "document": {
         "doc_id": "artificial-intelligence-transparency-statement-06bf0934",
         "label": "Health Direct",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 738,
+        "fetch_ms": 536,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -3601,10 +3605,10 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 82,
         "diff_removed": 68,
@@ -3624,10 +3628,10 @@
       "document": {
         "doc_id": "automation-and-artificial-intelligence-policy-9f165b8d",
         "label": "Australian Security Intelligence Organisation",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3154,
+        "fetch_ms": 2930,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-02T01:29:44.871663+10:00",
@@ -3638,12 +3642,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 471 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 472
+        "suspect_length": 471
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "commonwealth-scientific-and-industrial-research-organisation",
@@ -3657,10 +3661,10 @@
       "document": {
         "doc_id": "about-policies-artificial-intelligence-statement-1d46399f",
         "label": "Commonwealth Scientific and Industrial Research Organisation",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 139171,
+        "fetch_ms": 2543,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-09T20:48:38.392954+10:00",
@@ -3671,12 +3675,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 460 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
         "suspect_length": 460
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-offshore-petroleum-safety-and-environmental-management-authority",
@@ -3690,10 +3694,10 @@
       "document": {
         "doc_id": "about-ai-transparency-statement-19a58a8b",
         "label": "National Offshore Petroleum Safety and Environmental Management Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3849,
+        "fetch_ms": 2502,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -3704,12 +3708,12 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "unchanged",
+        "last_error": "too_short: 472 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-09-25T23:11:58.323739+10:00",
-        "suspect_length": 68
+        "suspect_length": 472
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "australian-maritime-safety-authority",
@@ -3723,10 +3727,10 @@
       "document": {
         "doc_id": "about-us-who-we-are-ai-transparency-statement-47544515",
         "label": "Australian Maritime Safety Authority",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 2247,
+        "fetch_ms": 3901,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -3736,7 +3740,7 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -3750,15 +3754,15 @@
       "obligation": "voluntary",
       "url": "https://www.infrastructureaustralia.gov.au/transparency-statement-use-artificial-intelligence-ai",
       "first_seen": "2026-09-25T23:11:58.323739+10:00",
-      "statement_date": "2026-12-10",
+      "statement_date": "2025-12-15",
       "last_change": null,
       "document": {
         "doc_id": "parency-statement-use-artificial-intelligence-ai-a8d406e6",
         "label": "Infrastructure Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 0,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 1,
         "http_status": null,
-        "fetch_ms": 3976,
+        "fetch_ms": 122483,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-04T10:44:43.830991+10:00",
@@ -3769,16 +3773,16 @@
         "extractor": "selenium+trafilatura",
         "pipeline_version": 3,
         "last_success": "2026-12-13T22:54:06.243135+10:00",
-        "last_error": "",
-        "status": "analysis_pending",
+        "last_error": "too_short: 68 chars is below the 500 char minimum",
+        "status": "suspect_scrape",
         "last_changed": "2026-12-13T22:54:06.243135+10:00",
-        "suspect_length": 472,
+        "suspect_length": 68,
         "previous_hashes": null,
         "diff_added": 4,
         "diff_removed": 2,
         "cosmetic_lines": 0
       },
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "national-library-of-australia",
@@ -3792,23 +3796,23 @@
       "document": {
         "doc_id": "rategies-artificial-intelligence-ai-transparency-dca75c80",
         "label": "National Library of Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 1494,
+        "fetch_ms": 1368,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "0eec7b90d1407a3581bfc1ff071fc1afa23e2d20ca292d11b500d67eb1288f64",
         "length": 3971,
-        "etag": "\"1797167072\"",
-        "last_modified": "Sun, 13 Dec 2026 13:04:32 GMT",
+        "etag": "\"1797258703\"",
+        "last_modified": "Mon, 14 Dec 2026 14:31:43 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 1,
         "diff_removed": 0,
@@ -3828,10 +3832,10 @@
       "document": {
         "doc_id": "our-organisation-governance-governance-policies-e3ae0c23",
         "label": "Northern Australia Infrastructure Facility",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 794,
+        "fetch_ms": 917,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
@@ -3841,10 +3845,10 @@
         "last_modified": null,
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "analysis_pending",
-        "last_changed": "2026-12-13T22:54:06.243135+10:00",
+        "last_changed": "2026-12-14T23:35:43.502419+10:00",
         "previous_hashes": null,
         "diff_added": 0,
         "diff_removed": 25,
@@ -3864,20 +3868,20 @@
       "document": {
         "doc_id": "ans-policies-and-plans-ai-transparency-statement-fb128199",
         "label": "Old Parliament House",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 187,
+        "fetch_ms": 247,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "941bca0ee460621d7a685b40876fbf3e1f46da605ea6815f71db5c521272590e",
         "length": 4185,
-        "etag": "\"1797165904-gzip\"",
-        "last_modified": "Sun, 13 Dec 2026 12:45:04 GMT",
+        "etag": "\"1797258521-gzip\"",
+        "last_modified": "Mon, 14 Dec 2026 14:28:41 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
@@ -3896,10 +3900,10 @@
       "document": {
         "doc_id": "ate-documents-policies-ai-transparency-statement-45745497",
         "label": "Screen Australia",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
-        "consecutive_failures": 5,
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
+        "consecutive_failures": 6,
         "http_status": null,
-        "fetch_ms": 3257,
+        "fetch_ms": 2015,
         "route": "render",
         "archived_at": null,
         "plain_blocked_at": "2026-12-07T17:29:57.747333+10:00",
@@ -3929,20 +3933,20 @@
       "document": {
         "doc_id": "t-corporate-governance-ai-transparency-statement-9cb5731a",
         "label": "Australian Reinsurance Pool Corporation",
-        "last_checked": "2026-12-13T22:54:06.243135+10:00",
+        "last_checked": "2026-12-14T23:35:43.502419+10:00",
         "consecutive_failures": 0,
         "http_status": 200,
-        "fetch_ms": 253,
+        "fetch_ms": 364,
         "route": "plain",
         "archived_at": null,
         "plain_blocked_at": null,
         "hash": "cb8ec283c122319d94dc38e2fb78d9fd05846fdd8a4ee0fb89da165f1fb3e75b",
         "length": 4083,
         "etag": null,
-        "last_modified": "Sun, 13 Dec 2026 13:04:40 GMT",
+        "last_modified": "Mon, 14 Dec 2026 14:31:48 GMT",
         "extractor": "trafilatura",
         "pipeline_version": 3,
-        "last_success": "2026-12-13T22:54:06.243135+10:00",
+        "last_success": "2026-12-14T23:35:43.502419+10:00",
         "last_error": "",
         "status": "unchanged",
         "last_changed": "2026-09-25T23:11:58.323739+10:00"
