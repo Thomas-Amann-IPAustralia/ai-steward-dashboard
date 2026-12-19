@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:00:08.999881+00:00",
+  "generated_at": "2026-12-19T04:57:33.415413+00:00",
   "window_days": 45,
   "min_relevance": 1,
   "sources": {
@@ -11,11 +11,11 @@
       "via": "Google News search",
       "note": "Parliament, PM&C, Treasury and agency pages about AI. Most gov.au sites refuse automated feed readers, so they are reached through search. Only headlines that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 125
+      "items": 122
     },
     "pm-gov-au": {
       "name": "Prime Minister of Australia",
@@ -25,8 +25,8 @@
       "via": "",
       "note": "Media releases, speeches and transcripts. Only items that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 3
@@ -39,8 +39,8 @@
       "via": "",
       "note": "The ABC's artificial intelligence topic.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 112
@@ -53,11 +53,11 @@
       "via": "",
       "note": "Guardian stories tagged both Australia news and artificial intelligence. No API key needed.",
       "status": "failing",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
       "last_success": "2026-11-23T07:11:01.545154+00:00",
-      "consecutive_failures": 24,
+      "consecutive_failures": 25,
       "last_error": "HTTP 403",
-      "items": 23
+      "items": 22
     },
     "sbs-news": {
       "name": "SBS News",
@@ -67,8 +67,8 @@
       "via": "",
       "note": "Only headlines that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 15
@@ -81,8 +81,8 @@
       "via": "",
       "note": "The APS's home paper. Some stories need a subscription. Only headlines that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 8
@@ -95,8 +95,8 @@
       "via": "",
       "note": "News for the Australian public sector. Only items that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 16
@@ -109,8 +109,8 @@
       "via": "",
       "note": "Local and state government news. Only headlines that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 5
@@ -123,8 +123,8 @@
       "via": "",
       "note": "Only items that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 0
@@ -137,8 +137,8 @@
       "via": "",
       "note": "Only items that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 15
@@ -151,11 +151,11 @@
       "via": "Google News search",
       "note": "Australian reporting on AI in and around government.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 363
+      "items": 367
     },
     "au-ai-regulation": {
       "name": "Australian AI regulation coverage",
@@ -165,11 +165,11 @@
       "via": "Google News search",
       "note": "Reporting on AI law, guardrails and privacy reform in Australia.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 368
+      "items": 364
     },
     "conversation-ai": {
       "name": "The Conversation — AI",
@@ -179,11 +179,11 @@
       "via": "",
       "note": "Analysis by researchers, from the Australian edition's AI topic.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 121
+      "items": 123
     },
     "oecd-ai-wonk": {
       "name": "OECD.AI Policy Observatory blog",
@@ -193,8 +193,8 @@
       "via": "",
       "note": "",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 4
@@ -207,8 +207,8 @@
       "via": "",
       "note": "",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 1
@@ -221,8 +221,8 @@
       "via": "",
       "note": "Only items that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 2
@@ -235,11 +235,11 @@
       "via": "",
       "note": "Includes EU AI Act implementation. Only items that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 4
+      "items": 3
     },
     "provider-policy-coverage": {
       "name": "AI provider policy coverage",
@@ -249,11 +249,11 @@
       "via": "Google News search",
       "note": "Reporting on changes to the terms, privacy and data-retention policies of AI services APS staff use.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 89
+      "items": 88
     },
     "openai-news": {
       "name": "OpenAI",
@@ -263,11 +263,11 @@
       "via": "",
       "note": "",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 123
+      "items": 125
     },
     "google-ai-blog": {
       "name": "Google — AI blog",
@@ -277,11 +277,11 @@
       "via": "",
       "note": "",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 37
+      "items": 38
     },
     "microsoft-on-the-issues": {
       "name": "Microsoft On the Issues",
@@ -291,8 +291,8 @@
       "via": "",
       "note": "Microsoft's policy and legal blog. Only items that mention AI are kept.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 5
@@ -305,11 +305,11 @@
       "via": "",
       "note": "Every incident and hazard the OECD records in Australia.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 23
+      "items": 21
     },
     "oecd-aim-government": {
       "name": "OECD AI Incidents Monitor — government, worldwide",
@@ -319,8 +319,8 @@
       "via": "",
       "note": "The most-reported incidents in the government, security and defence sector over the last fortnight.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
       "items": 128
@@ -333,14 +333,255 @@
       "via": "",
       "note": "The most widely reported AI incidents worldwide over the last ten days.",
       "status": "ok",
-      "last_checked": "2026-12-18T05:00:08.999881+00:00",
-      "last_success": "2026-12-18T05:00:08.999881+00:00",
+      "last_checked": "2026-12-19T04:57:33.415413+00:00",
+      "last_success": "2026-12-19T04:57:33.415413+00:00",
       "consecutive_failures": 0,
       "last_error": "",
-      "items": 30
+      "items": 33
     }
   },
   "items": [
+    {
+      "id": "58177a2cb7ef0ae0",
+      "kind": "news",
+      "title": "The movies have warned us about this for years. We should have listened",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWtxS1daSzR3S3ZSNXNLa3BXOWhTOGVDRUJJSkVZTXRoMTQ3QmhJYTVUOTJvMlJuRDlvZDZ2UG5FR1QxOWZBWC00ajItcjNZbEJxZnFXV3RZNUNyaDc5ZW1Hc1Q4b0preUJVa0xodl8wREp4YTc0T3UycFRiWG90VTZLZDV4RzM2aWx2dzQ4WUhTeGJKNG5Sb2puTjBoZWlTZ2N4Y0toUDJPd0c4",
+      "source_id": "au-ai-regulation",
+      "source_name": "Australian AI regulation coverage",
+      "category": "Australian news",
+      "publisher": "Bendigo Advertiser",
+      "published": "2026-12-19T00:04:19+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "4c3850e13ab8cc08",
+      "kind": "news",
+      "title": "Schumer says AI guardrails priority for Democrats in 2027",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUzhsOU82TURTbk1MNEZzV3hTSmVaTlJ2OTljSmZOX29DZGRUQUxFY05fR0t2VkNsQU1qR1JXbXhxMlI2RkFIcjhiVlZFakVaVktPYXlwOUZQc2tUQUZmM29Vam0zbEdNTEdpSFROUVhBSThvaXNPRURtbmM5S0hLN1pWaFJoZGs",
+      "source_id": "au-ai-regulation",
+      "source_name": "Australian AI regulation coverage",
+      "category": "Australian news",
+      "publisher": "Ticker News",
+      "published": "2026-12-18T20:45:59+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "AI risk, safety or governance development",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "bfa16e9dba772198",
+      "kind": "news",
+      "title": "Agentic Commerce Payments | Issues Prioritisation – Review of Payments System Regulation",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPLWtvMG10eElfbFhCVDFUV1BHb3pyUE4yaGJiX1JFTEFkUjhSclM3c0VCaV9RU05mc19JQXdPOU9CWFItaks4M0Q4bVB0ck9FVVBpME5nU2hXSG1NRUpzbjVpWVFQeTlkRFFoRW84S21hM0Y3elZaY01lSFJEQUw2RDMtMGxqQzg2UmdseEJmaWRJVURSR0F0dGMyZ2hLbWxES3MyNUdzUjl1bDNKUjdOQ1BKckV6WHBJSU8zdFJMSW02ekJ6M2txaGtXalp4WjduY2NCcXRDOUJBOEFQemN0eTdfbzdTMGxybEVySXNueWd5QTVWVWxB",
+      "source_id": "gov-au-ai",
+      "source_name": "Australian Government websites",
+      "category": "Australian Government",
+      "publisher": "rba.gov.au",
+      "published": "2026-12-18T19:51:08+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "AI risk, safety or governance development",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "2df8b8317df22fa4",
+      "kind": "news",
+      "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
+      "url": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
+      "source_id": "conversation-ai",
+      "source_name": "The Conversation — AI",
+      "category": "Analysis",
+      "publisher": "The Conversation",
+      "published": "2026-12-18T18:14:29+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "People overwhelmingly say they favor human-made music. But experiments suggest that actually listening to AI-generated songs can soften that preference.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "3cb322ebc6005c76",
+      "kind": "news",
+      "title": "Fears AI will crack encryption prompts urgent warning from Microsoft",
+      "url": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424",
+      "source_id": "abc-news-ai",
+      "source_name": "ABC News — AI",
+      "category": "Australian news",
+      "publisher": "ABC News",
+      "published": "2026-12-18T18:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "It is too dangerous to wait more than a year to upgrade encryption, Microsoft warns, fearing advances in artificial intelligence will soon crack the security that protects the world's data.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "Microsoft_Enterprise_AI_Terms"
+      ]
+    },
+    {
+      "id": "e7090fa704099495",
+      "kind": "news",
+      "title": "AI is changing the cybersecurity threats facing Canada. Is the country ready?",
+      "url": "https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420",
+      "source_id": "conversation-ai",
+      "source_name": "The Conversation — AI",
+      "category": "Analysis",
+      "publisher": "The Conversation",
+      "published": "2026-12-18T16:19:50+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "AI is making cyberattacks faster and easier to launch. Ottawa’s new action plan is welcome, but protecting essential services requires more than household preparedness.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "9c3087e6dec890ac",
+      "kind": "news",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source_id": "google-ai-blog",
+      "source_name": "Google — AI blog",
+      "category": "AI providers",
+      "publisher": "Google",
+      "published": "2026-12-18T16:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "Google_AI_Policies"
+      ]
+    },
+    {
+      "id": "4b925f665ce9f799",
+      "kind": "news",
+      "title": "AI can help humanity – but not without the humanities",
+      "url": "https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536",
+      "source_id": "conversation-ai",
+      "source_name": "The Conversation — AI",
+      "category": "Analysis",
+      "publisher": "The Conversation",
+      "published": "2026-12-18T13:31:36+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "Cicero, the Roman statesman who defined ‘the humanities,’ couldn’t have foreseen AI. But it’s made the liberal arts even more important.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "96ba28beb98b03a3",
+      "kind": "news",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source_id": "openai-news",
+      "source_name": "OpenAI",
+      "category": "AI providers",
+      "publisher": "OpenAI",
+      "published": "2026-12-18T11:30:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "OpenAI_Consumer_Terms",
+        "OpenAI_Enterprise_and_API_Terms"
+      ]
+    },
+    {
+      "id": "890bf851ffd66e3b",
+      "kind": "news",
+      "title": "UK launches 10-year AI plan amid calls for tighter regulation",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0FoRUgyclNscWYtMFBfR19JUXNnZnRIY3AtNlViV19XaEJDSkJSRUN5T2I5a0VHUFpFeHpha1NoN1lVQUdhUnl4UUFqV1ZwS3RFMzZiQ19USmp0UmVBUjdqOF9oaF9NdlJMUEtoeXpycEhCd3Y4eWlhYkpHdHhVSy1tdWVwR0dLdUpqSzQzSTBCdHRTQVplcEtpeEdFdw",
+      "source_id": "au-ai-regulation",
+      "source_name": "Australian AI regulation coverage",
+      "category": "Australian news",
+      "publisher": "Ticker News",
+      "published": "2026-12-18T10:53:53+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "AI risk, safety or governance development",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "c320d0ce2410f7cb",
+      "kind": "news",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source_id": "openai-news",
+      "source_name": "OpenAI",
+      "category": "AI providers",
+      "publisher": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "OpenAI_Consumer_Terms",
+        "OpenAI_Enterprise_and_API_Terms"
+      ]
+    },
+    {
+      "id": "05af3e46e8429475",
+      "kind": "news",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source_id": "openai-news",
+      "source_name": "OpenAI",
+      "category": "AI providers",
+      "publisher": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "OpenAI_Consumer_Terms",
+        "OpenAI_Enterprise_and_API_Terms"
+      ]
+    },
     {
       "id": "bd6fb4ea78b54a5b",
       "kind": "news",
@@ -359,6 +600,108 @@
       "relevance_source": "keywords",
       "topics": [],
       "related_policies": []
+    },
+    {
+      "id": "1e1ea5474ab9aa44",
+      "kind": "news",
+      "title": "Cyberattacks are testing public trust in AI",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONE1oT3J4OUtGcjRIaTd4SUZpVUVnaUJNbXByVlJJb0diRGRxeEp1OGdQZ0lBODFURmVHcjVYWDB0bTJPUnF2cEJObHdYU01qY1NHY3M5cXVqNkRpbnRkMHhKdlNGRWpHQkQxMzRqT3VpZ0JwZXpZaGt5Tm1ONnZnb2sxMGpMeFVRV2FKdWZBdFU5SUNWUUstYg",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "Australian Conveyancer",
+      "published": "2026-12-18T02:40:01+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "d6155bd01dce805b",
+      "kind": "news",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source_id": "openai-news",
+      "source_name": "OpenAI",
+      "category": "AI providers",
+      "publisher": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "OpenAI_Consumer_Terms"
+      ]
+    },
+    {
+      "id": "acd1c159b62c9c73",
+      "kind": "news",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source_id": "openai-news",
+      "source_name": "OpenAI",
+      "category": "AI providers",
+      "publisher": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "73a02bdceac0baa1",
+      "kind": "news",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source_id": "openai-news",
+      "source_name": "OpenAI",
+      "category": "AI providers",
+      "publisher": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "OpenAI_Consumer_Terms"
+      ]
+    },
+    {
+      "id": "8d8e11d94868f3f7",
+      "kind": "news",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source_id": "openai-news",
+      "source_name": "OpenAI",
+      "category": "AI providers",
+      "publisher": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "OpenAI_Consumer_Terms",
+        "OpenAI_Enterprise_and_API_Terms"
+      ]
     },
     {
       "id": "67097387a66391b1",
@@ -390,6 +733,44 @@
       "publisher": "Capital Brief",
       "published": "2026-12-17T22:59:00+00:00",
       "first_seen": "2026-12-18T05:00:08.999881+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "427fd172e8b7df47",
+      "kind": "news",
+      "title": "APSC releases provisional common agreements, with no change to APS pay rise offer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlBwOVFrbk9NbzItdFdVYmVCcWFPeFlwX1J0Q0tsU3JhR0xTRHNudHdtZDRSRjZyc0ZsWEZRM3FVTEFibTRacUthYjNvUXZYSXRDTjJvRWpzRmNxNmVmY3hLSC1Td1U1bUJacTFiV0ljZVRjbDFvWDZ5NVp3TTFxUmJuNFBXRl84aEo5Wm5CTS1USVQ4MHBhVWx4RTFseXFyQzJYRFQwbUthanNtRzNF",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "PS News",
+      "published": "2026-12-17T22:56:59+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 3,
+      "relevance_reason": "Australian government or policy development on AI",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "5430318cf34be62a",
+      "kind": "news",
+      "title": "Federal Government announces casual employee amendments to the Fair Work Act 2009 (Cth)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSWNYVWdMamhPOGpZQTVtdXNJZGpYbFgwWGc0NV9KeDZJOUZfTkl4QzBxQ21pVVdIRGRqRS1HZzU4NC01d2lNbFROSU5nWFlPQ2dZNERZNFN3TVJSaWR4YnZGbG9oUW1WM19zN2hwMHlvN1VPUk5Ib0Fza05kVkFDNGczMm1MeFlyMGR1RDRqOW95dnRPbDU1MEtNLTU1ZTNobTBrSGhwYzRJajdTU3JWRkMtM1ZjRDBUN192QlFCRVdsUnkxRTAteThNam8yWEhDNkRRMmgwM3FoVEk5YUdlMTE3TU1VQQ",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "Legal 500",
+      "published": "2026-12-17T19:39:09+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
       "summary": "",
       "tldr": "",
       "relevance": 1,
@@ -564,6 +945,25 @@
       "related_policies": [
         "Microsoft_Enterprise_AI_Terms"
       ]
+    },
+    {
+      "id": "3e4cf1c1036bddb0",
+      "kind": "news",
+      "title": "DW News. . Australians are finding some grocery shelves bare during the busiest shopping time of the year after cyberattacks targeted Woolworths, the nation's largest supermarket chain. #dwnews",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeEljRHZxbTZSNmdUQWpqdVV4bnZjbEdxYmtxUEpub3l5eDZiV3NoakMzS1lMdnVzT3FSQVcxenVlZHJsVUNoM29aaDgyWDRoT2J3cEUzS3ZPWVZlVUJKMW5WdFhRRUZzX0dRRXEzTHJHRXNaMFFHd0dRUjZNRlA0S2w0VGJ0bklnekRoa0FHMnVMUDgxUGpwUUt3NVNvMlkxMDhOREQ0RksyRjdCc08tYXVhRk03dlZ3SG5JZGhseG9UYVlPT1c2N0ROdEc4T3JaNGhzTFc0bDNXSUZubHhnZU1B",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "Facebook",
+      "published": "2026-12-17T14:00:52+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "AI development in Australia",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
     },
     {
       "id": "5665fd02ca7297c8",
@@ -848,7 +1248,21 @@
       "relevance_reason": "General AI news",
       "relevance_source": "keywords",
       "topics": [],
-      "related_policies": []
+      "related_policies": [],
+      "coverage": [
+        {
+          "title": "Services frozen as unions admit 'other details may be involved' in sweeping cyber hack",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFpjaks4cUVTVERVckRPQWpNaGRZdFBJN2pYSmprSFJlQUFnNmZ0XzFHZGV5dTlXMy1fRF9sc1hQTThqTnphLVZXeE9jNnUzSjFRTU1MeU45NlhiSU5WcGxudkdRNXFTei1FT0VuQkJiaTk0Skc3Tk0tWjdjRFBIcjVCMHlMZzc1S3h2alVWaFdEVTQxTHl6RXpLcmhHMTVaRUE",
+          "publisher": "The Senior",
+          "published": "2026-12-17T03:14:54+00:00"
+        },
+        {
+          "title": "Services frozen as unions admit 'other details may be involved' in sweeping cyber hack",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmJjc0hkMXJSRXEyZEVhYkUwX0p3aksyU3lOdjlQc1lXbWgyZEMwQUJxc0M4a21SSGZ4MkxfMm9jTGREQ1B3emVrRE9QUWVOMncwTl9UcHVZSnVycVFocVgzYU8xbmhjZ3RfaklDRUxWd1FnRDNnT0J4SkV2MEd5emFiS0dlMmV0a19ZVm1TQVY1Uy1qMlBOMW54YmM3VVFVcVVMODkyZ0lCUQ",
+          "publisher": "Inner East Review",
+          "published": "2026-12-17T06:40:45+00:00"
+        }
+      ]
     },
     {
       "id": "eb1cd30c8546b807",
@@ -985,6 +1399,91 @@
         "OpenAI_Consumer_Terms",
         "OpenAI_Enterprise_and_API_Terms"
       ]
+    },
+    {
+      "id": "3e6cfb147785ac60",
+      "kind": "incident",
+      "title": "London Police Deploy Facial Recognition Cameras in West End",
+      "url": "https://oecd.ai/en/incidents/2026-12-17-7589",
+      "source_id": "oecd-aim-government",
+      "source_name": "OECD AI Incidents Monitor — government, worldwide",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "London's Metropolitan Police are expanding the use of AI-powered facial recognition cameras in Leicester Square and the West End to identify and arrest wanted criminals. The technology has already led to numerous arrests, raising concerns about privacy, racial bias, and potential wrongful identification among civil…",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "AI risk, safety or governance development",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-12-17-7589",
+        "country": "United Kingdom",
+        "country_code": "GBR",
+        "harm_level": "AI incident",
+        "harm_types": [
+          "Human or fundamental rights"
+        ],
+        "harmed_entities": [
+          "General public"
+        ],
+        "industries": [
+          "Government, security, and defence"
+        ],
+        "principles": [
+          "Privacy & data governance",
+          "Fairness"
+        ],
+        "autonomy_level": "",
+        "articles": 41,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "0c0ad197ffcce7cc",
+      "kind": "incident",
+      "title": "EU Fines TikTok $2 Billion for AI-Driven Addictive Design Harming Minors",
+      "url": "https://oecd.ai/en/incidents/2026-12-17-d4bd",
+      "source_id": "oecd-aim-global",
+      "source_name": "OECD AI Incidents Monitor — most reported",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "The European Commission fined TikTok a record $2 billion for using AI-powered features like infinite scroll and personalized feeds that encourage excessive use, especially among minors. Regulators found these addictive designs harmed users' mental health and well-being, ordering TikTok to implement safeguards and…",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "AI risk, safety or governance development",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-12-17-d4bd",
+        "country": "",
+        "country_code": "",
+        "harm_level": "AI incident",
+        "harm_types": [
+          "Psychological"
+        ],
+        "harmed_entities": [
+          "Children",
+          "Consumers"
+        ],
+        "industries": [
+          "Media, social platforms, and marketing"
+        ],
+        "principles": [
+          "Human wellbeing",
+          "Democracy & human autonomy"
+        ],
+        "autonomy_level": "",
+        "articles": 1218,
+        "aiid_ids": []
+      }
     },
     {
       "id": "b288e69d9d1916ad",
@@ -1974,7 +2473,53 @@
           "Accountability"
         ],
         "autonomy_level": "",
-        "articles": 406,
+        "articles": 536,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "338a3fa42faf905f",
+      "kind": "incident",
+      "title": "Google Fined $1 Billion for AI Privacy Violations Involving Children",
+      "url": "https://oecd.ai/en/incidents/2026-12-16-42ff",
+      "source_id": "oecd-aim-global",
+      "source_name": "OECD AI Incidents Monitor — most reported",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "Google agreed to pay a $1 billion fine and allow parents and schools to disable AI features in its search engine after the FTC found it violated the Children's Online Privacy Protection Act by deploying the Gemini AI chatbot to children under 13 without parental consent in the United States.",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "Google_AI_Policies"
+      ],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-12-16-42ff",
+        "country": "United States",
+        "country_code": "USA",
+        "harm_level": "AI incident",
+        "harm_types": [
+          "Human or fundamental rights",
+          "Economic/Property"
+        ],
+        "harmed_entities": [
+          "Children",
+          "Business"
+        ],
+        "industries": [
+          "Consumer services"
+        ],
+        "principles": [
+          "Privacy & data governance",
+          "Respect of human rights"
+        ],
+        "autonomy_level": "",
+        "articles": 249,
         "aiid_ids": []
       }
     },
@@ -2786,7 +3331,7 @@
           "Respect of human rights"
         ],
         "autonomy_level": "",
-        "articles": 38,
+        "articles": 39,
         "aiid_ids": []
       }
     },
@@ -2830,7 +3375,7 @@
           "Democracy & human autonomy"
         ],
         "autonomy_level": "High-action autonomy (human-out-of-the-loop)",
-        "articles": 154,
+        "articles": 161,
         "aiid_ids": []
       }
     },
@@ -2878,7 +3423,7 @@
           "Respect of human rights"
         ],
         "autonomy_level": "No-action autonomy (human support)",
-        "articles": 189,
+        "articles": 213,
         "aiid_ids": []
       }
     },
@@ -2922,7 +3467,91 @@
           "Safety"
         ],
         "autonomy_level": "",
-        "articles": 71,
+        "articles": 73,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "b44c16346328ead2",
+      "kind": "incident",
+      "title": "US Senate Investigates AI Chip Exports Amid China Diversion Concerns",
+      "url": "https://oecd.ai/en/incidents/2026-12-15-e81c",
+      "source_id": "oecd-aim-government",
+      "source_name": "OECD AI Incidents Monitor — government, worldwide",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-12-15T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "US Senator Elizabeth Warren requested export data from the Commerce Department on advanced AI chips sent to Korea and nine other countries, amid concerns that Nvidia's AI semiconductors may be illegally diverted to China, including military-linked entities. The investigation aims to prevent potential misuse of AI…",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "AI incident involving government",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-12-15-e81c",
+        "country": "United States",
+        "country_code": "USA",
+        "harm_level": "AI hazard",
+        "harm_types": [
+          "Other"
+        ],
+        "harmed_entities": [],
+        "industries": [
+          "Robots, sensors, and IT hardware",
+          "Government, security, and defence"
+        ],
+        "principles": [],
+        "autonomy_level": "",
+        "articles": 22,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "e0a26476b9fc59fa",
+      "kind": "incident",
+      "title": "OpenAI's GPT-6.3 Astra Raises Privacy Concerns with Advanced Surveillance Capabilities",
+      "url": "https://oecd.ai/en/incidents/2026-12-15-be87",
+      "source_id": "oecd-aim-global",
+      "source_name": "OECD AI Incidents Monitor — most reported",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-12-15T00:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "OpenAI's GPT-6.3 Astra, launched in December 2026, has demonstrated the ability to infer smartphone PINs from webcam footage and reconstruct shredded documents, sparking significant privacy and security concerns. Tests show Astra successfully guessed hidden PINs in most cases, highlighting risks of AI-enabled…",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "OpenAI_Consumer_Terms",
+        "OpenAI_Enterprise_and_API_Terms"
+      ],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-12-15-be87",
+        "country": "United States",
+        "country_code": "USA",
+        "harm_level": "AI incident",
+        "harm_types": [
+          "Human or fundamental rights"
+        ],
+        "harmed_entities": [
+          "General public"
+        ],
+        "industries": [
+          "General or personal use",
+          "Digital security"
+        ],
+        "principles": [
+          "Privacy & data governance",
+          "Safety"
+        ],
+        "autonomy_level": "",
+        "articles": 189,
         "aiid_ids": []
       }
     },
@@ -3324,6 +3953,12 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHhobEY4OFhVTlM4YXV0ZjZBWWVlRkgxODh2Y0lkVXJ3SEtlV0JyazB5MHltTVBjMlVIbTdRN3hSYU0zamVxcjZJUGlSQkJDMFFlVVQxTUEzWHNYczlKTGRPQTZLVHVBWXNabGVVUnhsdjREdWN0elg1akhvdDE3eQ",
           "publisher": "Reef Authority",
           "published": "2026-11-17T08:00:00+00:00"
+        },
+        {
+          "title": "Artificial Intelligence Transparency Statement",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUlFTm50elptLThqNEVCVV9lYVVSUEVFNWxCRzR3bjZoRVM3QnFBMUdTTk9RblpUSDQ1czAxdjViVVRLVzV1NGg5LXc2aVB1N2dNUUlfLTJHVlNRUTJtVWQ4aHI2UTZEQlg1blBnaWlkd2tsdDZaVjFINkdRcDNuY1pUZmM",
+          "publisher": "Net Zero Economy Authority",
+          "published": "2026-12-08T08:00:00+00:00"
         }
       ]
     },
@@ -3675,7 +4310,7 @@
           "Safety"
         ],
         "autonomy_level": "",
-        "articles": 495,
+        "articles": 584,
         "aiid_ids": []
       }
     },
@@ -3721,7 +4356,7 @@
           "Respect of human rights"
         ],
         "autonomy_level": "No-action autonomy (human support)",
-        "articles": 80,
+        "articles": 82,
         "aiid_ids": []
       }
     },
@@ -3764,7 +4399,7 @@
           "Safety"
         ],
         "autonomy_level": "",
-        "articles": 37,
+        "articles": 45,
         "aiid_ids": []
       }
     },
@@ -3916,6 +4551,25 @@
       "tldr": "",
       "relevance": 1,
       "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "ccbb0c4dcb910b4f",
+      "kind": "news",
+      "title": "A new poll paints a stark picture of Australia's discontent",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVZUb0QzZTZmQUxHbU8zN2pQTktzdXFhTFFCcmlkSUQ3UHUxU1pSSm5oZlhPN2xtVW5jaG5IdW1ZYWtBc19YMkZGY29RVWtJZ0NsWXlLd3M3ME5uOWRMRk82RDlZekFvY2JuckhKQVYtVEQ4OUdvQVJRQmp5NGpuSGY1amQ",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "published": "2026-12-13T18:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "AI development in Australia",
       "relevance_source": "keywords",
       "topics": [],
       "related_policies": []
@@ -4444,7 +5098,15 @@
       "relevance_reason": "General AI news",
       "relevance_source": "keywords",
       "topics": [],
-      "related_policies": []
+      "related_policies": [],
+      "coverage": [
+        {
+          "title": "Albo on AI collision course with Trump",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVEtuakd3alJzemFuZENZZ0VNWmJPS2JEYU5ZbkFaMHJ2WjB0WUlZVnBYUU85d0FDeTd5a0gzSDhlcElZdF94ZXBGR1dxbERZVjVyNVFlRU5tdzlqb3V2eDh3Ui05WnlETHFPcmVvVUtBaWNrUXJ4OUdFM3FyVlhjVDZ2aGs3N28xaDZnMEt0V0ZtNGZjLVBDR1Bvd2JhU283SkNHZEJwWWw2MnlrMFI5ekZWWll1YkVXUHFKLUhENEdUcjNMUDFLU3ZfRUhBWmdUQ2NsRDBIdFA0UQ",
+          "publisher": "Geelong Advertiser",
+          "published": "2026-12-11T19:06:31+00:00"
+        }
+      ]
     },
     {
       "id": "7a4c2f1bb31033c4",
@@ -5259,7 +5921,7 @@
           "Robustness & digital security"
         ],
         "autonomy_level": "",
-        "articles": 126,
+        "articles": 170,
         "aiid_ids": []
       }
     },
@@ -7631,7 +8293,7 @@
           "Safety"
         ],
         "autonomy_level": "",
-        "articles": 208,
+        "articles": 209,
         "aiid_ids": []
       }
     },
@@ -7716,7 +8378,7 @@
           "Robustness & digital security"
         ],
         "autonomy_level": "",
-        "articles": 339,
+        "articles": 342,
         "aiid_ids": []
       }
     },
@@ -10780,6 +11442,25 @@
       "publisher": "Proactive Investors Australia",
       "published": "2026-12-04T08:00:00+00:00",
       "first_seen": "2026-12-18T05:00:08.999881+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "6529e47d24283617",
+      "kind": "news",
+      "title": "Agentic AI",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XLXI1OEQwUl94aWZfbEFRa2d1anVaZlE4VEZSUXRERVhZakRqN2c0RHFzR002SnVfVGlFaTRaOHZUMmdoWExxbHV1Tk5MTTRpWTBjY0N3U3ZhcktMcDZVLXVkUkV4Qk9P",
+      "source_id": "gov-au-ai",
+      "source_name": "Australian Government websites",
+      "category": "Australian Government",
+      "publisher": "Australian Government Architecture",
+      "published": "2026-12-04T08:00:00+00:00",
+      "first_seen": "2026-12-19T04:57:33.415413+00:00",
       "summary": "",
       "tldr": "",
       "relevance": 1,
@@ -36784,632 +37465,6 @@
         "OpenAI_Consumer_Terms",
         "OpenAI_Enterprise_and_API_Terms"
       ]
-    },
-    {
-      "id": "84c8121889393442",
-      "kind": "news",
-      "title": "Assistant Analyst, Policy - NSW Office of AI",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmIxb1UtUDVwTzhMeDNzQ0RDNTZVX0Fkc21hNlJIQTljMXlVU1FTRHk1blk3N1ZwVXdXZ25KMmpsUWVhYmJDTG0xRk9pZ2R2V0ZVNjFZTWJ3azdaTnpPT1lGM3JEcnZjV1hPMEJaYWxSWS1oUl9rUEpvQTJLQnQ0Y0JuSkhYbDg",
-      "source_id": "gov-au-ai",
-      "source_name": "Australian Government websites",
-      "category": "Australian Government",
-      "publisher": "NSW Government",
-      "published": "2026-11-04T03:50:09+00:00",
-      "first_seen": "2026-11-06T06:14:00.307030+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 3,
-      "relevance_reason": "Australian government or policy development on AI",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "18fa0ead8b61cb4e",
-      "kind": "news",
-      "title": "Shocking rates of AI deepfake abuse revealed",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14X09yVHFzbzdfNVBqSXMzcDJnalkzWmltLVhDNGNScF8wZXVySEJleEh4UFpSRlNlQmE2Tml4N2stcDNvajl2cWNsZWhOT0U2T3JVT1l3Z282TUNVLUk3R3JtdnJ6aGNsM1dpeDRyeTB0ZGlHVDZ5ejBwbFlkQQ",
-      "source_id": "au-public-sector-ai",
-      "source_name": "APS & government AI coverage",
-      "category": "Australian news",
-      "publisher": "Yahoo News Australia",
-      "published": "2026-11-04T03:32:00+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "8a01050c2b312aba",
-      "kind": "news",
-      "title": "Councils Back Greens' Data Centre Moratorium Call",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDMxWVFiRlVGdlFnZTkzdWRRU3JvM28xbXZhOVpyNWFzZXlJcWFKdmg0TTNEck8zVnEtZkc0TWY3d00yUVhYWmNpSXBrN0xEcmctSmtuU3NlelJfY1JEZlBWbnhOVjhxQlJIaDB0eUZyemtEbGtLdUlUS2VCUkJhckFPby1CYUFydzhZbg",
-      "source_id": "au-ai-regulation",
-      "source_name": "Australian AI regulation coverage",
-      "category": "Australian news",
-      "publisher": "Mirage News",
-      "published": "2026-11-04T03:24:00+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "2649ea4c218b302a",
-      "kind": "news",
-      "title": "Ai Group wants Queensland IR bill amended to repeal Chapter 10A and regulated-worker compensation provisions",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2c0dnNJSXltWGEyRW5UQnBBS19Ob2JieUdRMk5zUkt0MVFQaVRlZXdRZXdZRXp2YVo1MTlDYmViNkJTUlJEWEs0cWpRc2NzTFpYWTZmMUNFTmVqUTFnanVSVW9KbEE0U3dKMW03UGNxalNCQ2t6ZmZCVDZDU3BMNHZBUkxYWTJ0M3NVTXVB",
-      "source_id": "au-ai-regulation",
-      "source_name": "Australian AI regulation coverage",
-      "category": "Australian news",
-      "publisher": "onnotice.com.au",
-      "published": "2026-11-04T03:00:00+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "AI development in Australia",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "b9b8449b1d169af3",
-      "kind": "news",
-      "title": "AI has low impact on job vacancies in August",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRlRIY2pRbDVIazg0SXJ3UkV1MUg3Ymxrb09KUFhIVXd3S3FSbFFCZlZBWkhDNEVHT3U1SmdHYWwteC1teUZzVkZ6c0RRNzFsemY4WGFYTHhuZTRCc1dheXRmRmp4ekZ1QUlkN2g5SVhMX2IxZWpEMG1PamlBTEVqMDdTLVF2NkhFQWRiMHVCcGFhMHc",
-      "source_id": "gov-au-ai",
-      "source_name": "Australian Government websites",
-      "category": "Australian Government",
-      "publisher": "Australian Bureau of Statistics",
-      "published": "2026-11-04T00:32:03+00:00",
-      "first_seen": "2026-11-05T06:15:04.734031+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "a9578a385fbd7427",
-      "kind": "news",
-      "title": "Canva layoffs: design giant to cut or relocate more than 1,200 jobs in major restructure",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/04/canva-layoffs-job-cuts-restructure",
-      "source_id": "guardian-au-ai",
-      "source_name": "Guardian Australia — AI",
-      "category": "Australian news",
-      "publisher": "The Guardian",
-      "published": "2026-11-04T00:14:49+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "Chief executive Melanie Perkins describes job cuts as ‘without doubt the hardest moment in our thirteen-year history’ in email to staff",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "eaf4c33df1fb1175",
-      "kind": "news",
-      "title": "Introducing Images 2.6",
-      "url": "https://openai.com/index/introducing-images-2-6",
-      "source_id": "openai-news",
-      "source_name": "OpenAI",
-      "category": "AI providers",
-      "publisher": "OpenAI",
-      "published": "2026-11-04T00:00:00+00:00",
-      "first_seen": "2026-11-05T06:15:04.734031+00:00",
-      "summary": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "Involves a provider whose policies are monitored here",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [
-        "OpenAI_Consumer_Terms"
-      ]
-    },
-    {
-      "id": "3190150ab90bf024",
-      "kind": "news",
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "source_id": "openai-news",
-      "source_name": "OpenAI",
-      "category": "AI providers",
-      "publisher": "OpenAI",
-      "published": "2026-11-04T00:00:00+00:00",
-      "first_seen": "2026-11-05T06:15:04.734031+00:00",
-      "summary": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "90a31dbd26194c87",
-      "kind": "incident",
-      "title": "AI-Generated Deepfake Videos Used in Victorian Election Campaigns Spread Misinformation",
-      "url": "https://oecd.ai/en/incidents/2026-11-04-e17c",
-      "source_id": "oecd-aim-australia",
-      "source_name": "OECD AI Incidents Monitor — Australia",
-      "category": "AI incidents",
-      "publisher": "OECD AI Incidents Monitor",
-      "published": "2026-11-04T00:00:00+00:00",
-      "first_seen": "2026-11-07T05:39:50.436525+00:00",
-      "summary": "Victorian political parties used AI-generated deepfake videos in election ads, falsely depicting opponents making misleading statements about healthcare and other issues. These deepfakes, posted on social media, sparked public backlash and concerns over eroding trust in politics and the spread of misinformation during…",
-      "tldr": "",
-      "relevance": 3,
-      "relevance_reason": "AI incident in Australia",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [],
-      "incident": {
-        "source": "oecd_aim",
-        "incident_id": "2026-11-04-e17c",
-        "country": "Australia",
-        "country_code": "AUS",
-        "harm_level": "AI incident",
-        "harm_types": [
-          "Reputational",
-          "Public interest"
-        ],
-        "harmed_entities": [
-          "General public",
-          "Government"
-        ],
-        "industries": [
-          "Media, social platforms, and marketing"
-        ],
-        "principles": [
-          "Transparency & explainability",
-          "Democracy & human autonomy"
-        ],
-        "autonomy_level": "No-action autonomy (human support)",
-        "articles": 5,
-        "aiid_ids": []
-      }
-    },
-    {
-      "id": "44fe8b2eeccb5bcb",
-      "kind": "incident",
-      "title": "UK Warns of Potential AI-Enabled Cyber Threats from China; Beijing Denies Allegations",
-      "url": "https://oecd.ai/en/incidents/2026-11-04-c638",
-      "source_id": "oecd-aim-government",
-      "source_name": "OECD AI Incidents Monitor — government, worldwide",
-      "category": "AI incidents",
-      "publisher": "OECD AI Incidents Monitor",
-      "published": "2026-11-04T00:00:00+00:00",
-      "first_seen": "2026-11-07T05:39:50.436525+00:00",
-      "summary": "Britain's National Cyber Security Centre warned that by 2028, China could use AI-driven cyber operations to target UK critical infrastructure. China strongly rejected these claims, calling them speculative and politically motivated, and urged for international cooperation on AI governance. No actual AI incident has…",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "AI risk, safety or governance development",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [],
-      "incident": {
-        "source": "oecd_aim",
-        "incident_id": "2026-11-04-c638",
-        "country": "United Kingdom",
-        "country_code": "GBR",
-        "harm_level": "AI hazard",
-        "harm_types": [
-          "Public interest"
-        ],
-        "harmed_entities": [
-          "Government",
-          "General public"
-        ],
-        "industries": [
-          "Digital security",
-          "Government, security, and defence"
-        ],
-        "principles": [
-          "Robustness & digital security",
-          "Safety"
-        ],
-        "autonomy_level": "",
-        "articles": 14,
-        "aiid_ids": []
-      }
-    },
-    {
-      "id": "677021d27be55bf1",
-      "kind": "incident",
-      "title": "Australian Businesses Anticipate AI-Driven Job Reductions",
-      "url": "https://oecd.ai/en/incidents/2026-11-04-fba6",
-      "source_id": "oecd-aim-australia",
-      "source_name": "OECD AI Incidents Monitor — Australia",
-      "category": "AI incidents",
-      "publisher": "OECD AI Incidents Monitor",
-      "published": "2026-11-04T00:00:00+00:00",
-      "first_seen": "2026-11-08T05:44:32.081967+00:00",
-      "summary": "Australian businesses report limited current impact of AI on recruitment, but many expect future job reductions, especially in media, telecommunications, and wholesale sectors. Government and experts monitor AI's evolving influence on employment, with uncertainty about when and how AI will significantly affect…",
-      "tldr": "",
-      "relevance": 3,
-      "relevance_reason": "Australian government or policy development on AI",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [],
-      "incident": {
-        "source": "oecd_aim",
-        "incident_id": "2026-11-04-fba6",
-        "country": "Australia",
-        "country_code": "AUS",
-        "harm_level": "AI incident",
-        "harm_types": [],
-        "harmed_entities": [],
-        "industries": [
-          "Media, social platforms, and marketing",
-          "Logistics, wholesale, and retail"
-        ],
-        "principles": [],
-        "autonomy_level": "",
-        "articles": 3,
-        "aiid_ids": []
-      }
-    },
-    {
-      "id": "14822f5a0b0b96e5",
-      "kind": "incident",
-      "title": "AI-Powered Underwater Combat Drones Enter Production and Face Operational Risks",
-      "url": "https://oecd.ai/en/incidents/2026-11-04-06e4",
-      "source_id": "oecd-aim-government",
-      "source_name": "OECD AI Incidents Monitor — government, worldwide",
-      "category": "AI incidents",
-      "publisher": "OECD AI Incidents Monitor",
-      "published": "2026-11-04T00:00:00+00:00",
-      "first_seen": "2026-11-08T05:44:32.081967+00:00",
-      "summary": "France has launched production of the UCUV, an autonomous combat underwater vehicle equipped with AI for independent mission execution, with sea trials set for 2028. Meanwhile, an American AI-powered underwater drone malfunctioned and was captured by Iran, highlighting operational risks and potential future hazards of…",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [],
-      "incident": {
-        "source": "oecd_aim",
-        "incident_id": "2026-11-04-06e4",
-        "country": "France",
-        "country_code": "FRA",
-        "harm_level": "AI hazard",
-        "harm_types": [
-          "Economic/Property",
-          "Public interest"
-        ],
-        "harmed_entities": [
-          "Government"
-        ],
-        "industries": [
-          "Government, security, and defence",
-          "Robots, sensors, and IT hardware"
-        ],
-        "principles": [
-          "Robustness & digital security",
-          "Safety"
-        ],
-        "autonomy_level": "High-action autonomy (human-out-of-the-loop)",
-        "articles": 16,
-        "aiid_ids": []
-      }
-    },
-    {
-      "id": "48c1bf96c5dcbd53",
-      "kind": "news",
-      "title": "DATA GLOBAL PTY LTD Enters Australian Market with DGX B300 AI Server Cluster at Micron21 Data Centre",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lSmwyVld3ai1xenlsZVQtTGpIVEw0R3hvSGUyZDRSQ2swMWNWNDJNUUx6NE5aYU1RQlZlWTAwcDJjdmdiTDFOZkFZMUwtdE1kdXRyT0pHbTVCUmxwZUVzVjNhNmVJRHE0VVUyOQ",
-      "source_id": "au-ai-regulation",
-      "source_name": "Australian AI regulation coverage",
-      "category": "Australian news",
-      "publisher": "aapnews.aap.com.au",
-      "published": "2026-11-03T22:02:35+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "AI development in Australia",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [],
-      "coverage": [
-        {
-          "title": "DATA GLOBAL PTY LTD Enters Australian Market with DGX B300 AI Server Cluster at Micron21 Data Centre",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbDR0SUpBNnNMcnc0TG5BdmpRZzlFYVg2QVd3M2RNdmtkcE5ORFB5TVh1cndZdGxlbEx0UGFrZ0VOR2YtV2pwTkdIcE10Mk9ucU9nbUdzTDZvT1Rrbmt0Q1hUV0pTMEhNMWlTY1JrZWVpRm1XQ2VFTFl5MmxPTUk4NFpGY0lBMkt5NkROWDFSOTBteU1j",
-          "publisher": "Yahoo Finance",
-          "published": "2026-11-03T22:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "daebc72f05ade30c",
-      "kind": "news",
-      "title": "Securing the Digital World: AI-Driven Defense of the Cyber Domain",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmlUZjhJV2pZN2VyYm1Oelg3YmlaWXpFQ0I5bjlwTXZjZGNERDE1OFprMHZubkpnc3J3RlB6Zk1aQjBGY2xLTGRreVByWFZteGpIVmdaUFhpMjRRdlBZcURoaVhrQ0o5RzVNdlhUREpzdFMzUmN5RFJhXzRXZHNxa1QwOEJTR2VyQ0VLQkRmaVlEYU44eS05UjFEcw",
-      "source_id": "gov-au-ai",
-      "source_name": "Australian Government websites",
-      "category": "Australian Government",
-      "publisher": "Air Force – The Runway",
-      "published": "2026-11-03T20:02:43+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "397b1e1cf6a17753",
-      "kind": "news",
-      "title": "Firmus lab approved without council vote, sparking calls for reform",
-      "url": "https://www.abc.net.au/news/2026-11-04/firmus-ai-research-and-development-facility-approved-tasmania/107341404",
-      "source_id": "abc-news-ai",
-      "source_name": "ABC News — AI",
-      "category": "Australian news",
-      "publisher": "ABC News",
-      "published": "2026-11-03T18:51:17+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "A Firmus AI research and development facility has received approval, reiterating calls to overhaul a planning scheme criticised as being unfit for purpose.",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "7cc128f948018876",
-      "kind": "news",
-      "title": "Jonathan Swift foresaw the pitfalls of AI in Gulliver’s Travels",
-      "url": "https://theconversation.com/jonathan-swift-foresaw-the-pitfalls-of-ai-in-gullivers-travels-295594",
-      "source_id": "conversation-ai",
-      "source_name": "The Conversation — AI",
-      "category": "Analysis",
-      "publisher": "The Conversation",
-      "published": "2026-11-03T16:15:18+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "On Gulliver’s third travel he meets the Projectors who have come up with a device that is surprisingly similar to our modern large language models.",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "afe3b487b812eb40",
-      "kind": "news",
-      "title": "OpenAI is quietly renaming data centers ‘compute campuses’",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0RKYkJfbFhrMGhDQlhSMHlxUEF6dGdjbDZPc0tYeU9hNEZGQVlEeXZuTlZZa1hFM0hwcE9ZUmFNUFd0ZERES1hkQjJkU0J4OF9WdmJ4dU5mY2xpM3kzWkYxbmFCNDQ0amVYTUdZakdCYkRLaFF3TnV3UERrVTFIYWRCUUNJV2NuOVlRRTZmd2MwSFdFd0JZejhoaWczQno0emxKVFBFSFNYR0h5ODktNHZyOEU3UQ",
-      "source_id": "provider-policy-coverage",
-      "source_name": "AI provider policy coverage",
-      "category": "AI providers",
-      "publisher": "The Verge",
-      "published": "2026-11-03T15:00:44+00:00",
-      "first_seen": "2026-11-07T05:39:50.436525+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "Involves a provider whose policies are monitored here",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [
-        "OpenAI_Consumer_Terms",
-        "OpenAI_Enterprise_and_API_Terms"
-      ]
-    },
-    {
-      "id": "45dee1c7103f71bc",
-      "kind": "news",
-      "title": "Australia’s RBA Raises Rate to 18-Year High Amid AI Price Pressures",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xOUpkaDd4Y2hvX3E5RURNR0JxbFM1MGJVMjBnMzFYblRkUGlKRTBBNUZ2aGZnQUxVQ2tHNVl1T0UwUE52cVltcFprWUJTSC1QdGc4eUxpNlVlSGc",
-      "source_id": "au-ai-regulation",
-      "source_name": "Australian AI regulation coverage",
-      "category": "Australian news",
-      "publisher": "TOKENPOST",
-      "published": "2026-11-03T12:33:35+00:00",
-      "first_seen": "2026-11-07T05:39:50.436525+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "AI development in Australia",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "6725ae33f589c8b6",
-      "kind": "news",
-      "title": "Accelerating engineering for the physical world",
-      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "source_id": "openai-news",
-      "source_name": "OpenAI",
-      "category": "AI providers",
-      "publisher": "OpenAI",
-      "published": "2026-11-03T12:00:00+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "Involves a provider whose policies are monitored here",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [
-        "OpenAI_Consumer_Terms"
-      ]
-    },
-    {
-      "id": "2e2315828e4d5521",
-      "kind": "news",
-      "title": "Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
-      "url": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
-      "source_id": "eu-digital-strategy",
-      "source_name": "European Commission — Digital Strategy",
-      "category": "International",
-      "publisher": "European Commission",
-      "published": "2026-11-03T10:49:00+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "acef3db8ef61d104",
-      "kind": "news",
-      "title": "Echo IQ Limited (ASX:EIQ): Cardiac AI Assessments and EchoSolv Regulation",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWFRajdESEgtZGtnZk51V2RqTFY2SHdrM2o2UDJkSnZVQnVMaXF5Z1BBUkNHOHcxNkJQd0YzaUQ1SUx2TTF3aEh2cmdUdkcyaWIwdmViVERnT2tma2VES1ROWFk5ZUpFRFpFcEZJamRDS3pTT3hzZzI3RzJrZV80bkVvX1ZCOUMzWXVNVG15SmluNGI2WlNDblg3akY3TjlwLUpTaTVhemxFdnBK",
-      "source_id": "au-ai-regulation",
-      "source_name": "Australian AI regulation coverage",
-      "category": "Australian news",
-      "publisher": "Kalkine",
-      "published": "2026-11-03T10:30:00+00:00",
-      "first_seen": "2026-11-05T06:15:04.734031+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "AI risk, safety or governance development",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "e1b0c612d4c463fb",
-      "kind": "news",
-      "title": "Artificial intelligence and data centres progress report",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEFHaXFrOUwzTFhlSl9TODZ0UHM0SXliT3pRa0Q2RDI2M0k3WVNwckJleVVwYjN3ODZVYTlMVlUwR3U2Um8xVGp4dHNDbHFUcy1XTDVVeGhPVy12Y244MVdRay1TOVkxQTc2UlFYNXNQMDlpNXhHaDRWNTBwM1FneU0xekpkaHhjWmQ1TFA2MTJYbEstTjFXSDNEUlJRNjlZOFdvUUlKd3FzMGg5ZW5CcGVCc3pwWlZWaGxxNGRXT3IzSFdqbFE",
-      "source_id": "gov-au-ai",
-      "source_name": "Australian Government websites",
-      "category": "Australian Government",
-      "publisher": "Parliament of Australia",
-      "published": "2026-11-03T08:36:20+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "General AI news",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "cbcfeb757e690557",
-      "kind": "news",
-      "title": "PauseAI Australia submission to the Joint Select Committee on Artificial Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaFNsUWQyMEQybG9Qd3gwbUE2STY0S29zTWd2c2x3dndQWmZxalprd2lNbUFvTW4xRjlqY3UtcXZyazk5QWNhMG8ySDN6TXZkWGI3ekpBNUtBenRvLWI4M1VGR3JxY1R4VldmbHFoQUtWV1VvTTlydFVpVFZCQldmRXpjU1dORk1CaGE3bHVsRTRpMHBlQW0zblNn",
-      "source_id": "gov-au-ai",
-      "source_name": "Australian Government websites",
-      "category": "Australian Government",
-      "publisher": "Parliament of Australia",
-      "published": "2026-11-03T08:04:45+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "AI development in Australia",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "1e0fc1c622c660f5",
-      "kind": "news",
-      "title": "How Cisco defends at machine speed with OpenAI",
-      "url": "https://openai.com/index/cisco-cyber",
-      "source_id": "openai-news",
-      "source_name": "OpenAI",
-      "category": "AI providers",
-      "publisher": "OpenAI",
-      "published": "2026-11-03T08:00:00+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "Involves a provider whose policies are monitored here",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [
-        "OpenAI_Consumer_Terms",
-        "OpenAI_Enterprise_and_API_Terms"
-      ]
-    },
-    {
-      "id": "83af87818f52585c",
-      "kind": "news",
-      "title": "Heimstaden is changing residential real estate management with AI",
-      "url": "https://openai.com/index/heimstaden",
-      "source_id": "openai-news",
-      "source_name": "OpenAI",
-      "category": "AI providers",
-      "publisher": "OpenAI",
-      "published": "2026-11-03T08:00:00+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "Involves a provider whose policies are monitored here",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": [
-        "OpenAI_Consumer_Terms",
-        "OpenAI_Enterprise_and_API_Terms"
-      ]
-    },
-    {
-      "id": "61b7f75f05c88c77",
-      "kind": "news",
-      "title": "Privacy Act, 10 December: even a spreadsheet can be caught",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUZOeERSS1ZzVXdXZlB2Y0RRRG1ZbVpWOGNNck84b0o2R2NIRVhSZkw0VDFvbzJzQm1WcXJBZl9xaTh3dU5VS0d6c3Nfazgycl9XWUFtT3hXVDZQYTNBc1ZmUVprWkp2RkdUQ2xpWDZ1V1VrWEowQjJqTGpSVHBFUlctSFBuXzNGNFpBRXlaXzRVZVN5YXc",
-      "source_id": "au-ai-regulation",
-      "source_name": "Australian AI regulation coverage",
-      "category": "Australian news",
-      "publisher": "Webcoda",
-      "published": "2026-11-03T07:22:42+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 1,
-      "relevance_reason": "AI risk, safety or governance development",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
-    },
-    {
-      "id": "ecc5e8d26f42a494",
-      "kind": "news",
-      "title": "Australia’s High Court hears bid to overturn under-16s social media ban",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTV2Nk5idzJjbzF2ZHYxeFRmMTJZMjVtTThDNzVLektRcWN5dlRZc1F4RHUzR2tnQVNFOUZ2TEh1SXBMOU00TFdWemxPdmo1Z05kNG9FdTVTUjNCem9relB1cVRZbDJSQnFTZFVmY1JScmVBTTlvcG5pUzR4NXk0bjZHdTExaWo3Rmtfb3FhRERNaTlDR080b29pb0VpdkVLWTRpVUxZSFU3Ukh0LVY3ZNIBtgFBVV95cUxNbEMyR1JCT2NMUTI3UXFoY3paSFl5SnFSRVpzV25fUFYwUEJIWWhjNkkwTkZ6UGxmMU9WSnZfQzdESHBIMlRadVlIT2RtbjJsQTh1NGdQeXBHblV4dVd0MG5Rb0JGYVFQYS1Tb1Zpc21UemFLeGJiLXRCbzlOWlZRbVFIZ3hyZGtZVWxPaS1pb1lmRG9Qd243NUR5dEJ2dTlkQ3dkVGdBME1FelNQaGpaRnd1aWpkUQ",
-      "source_id": "au-ai-regulation",
-      "source_name": "Australian AI regulation coverage",
-      "category": "Australian news",
-      "publisher": "Al Jazeera",
-      "published": "2026-11-03T07:17:23+00:00",
-      "first_seen": "2026-11-04T05:54:39.510269+00:00",
-      "summary": "",
-      "tldr": "",
-      "relevance": 2,
-      "relevance_reason": "AI development in Australia",
-      "relevance_source": "keywords",
-      "topics": [],
-      "related_policies": []
     }
   ]
 }
