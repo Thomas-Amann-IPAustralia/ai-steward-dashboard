@@ -2,6 +2,165 @@
   "month": "2026-11",
   "items": [
     {
+      "id": "0512432696aa5f7c",
+      "kind": "news",
+      "title": "Cancelled AI data centre 'victory for people power' after backlash",
+      "url": "https://www.abc.net.au/news/2026-11-08/sydney-ai-data-centre-scrapped-after-community-backlash/107360592",
+      "source_id": "abc-news-ai",
+      "source_name": "ABC News — AI",
+      "category": "Australian news",
+      "publisher": "ABC News",
+      "published": "2026-11-08T03:26:43+00:00",
+      "first_seen": "2026-11-08T05:44:32.081967+00:00",
+      "summary": "It is the latest in a series of proposed data centres to be scrapped following public opposition.",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "e21d85d706bfe45a",
+      "kind": "incident",
+      "title": "Greece Plans Major Military AI Integration with Drones and Fighter Jets by 2030",
+      "url": "https://oecd.ai/en/incidents/2026-11-08-eaa5",
+      "source_id": "oecd-aim-government",
+      "source_name": "OECD AI Incidents Monitor — government, worldwide",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-11-08T00:00:00+00:00",
+      "first_seen": "2026-11-10T07:02:45.901458+00:00",
+      "summary": "Greece's Ministry of National Defence, led by Nikos Dendias, announced a comprehensive modernization plan for the Hellenic Air Force by 2030, including 200 advanced fighter jets and hundreds of AI-enabled unmanned aerial vehicles (drones). This large-scale military AI deployment poses credible future risks associated…",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-11-08-eaa5",
+        "country": "Greece",
+        "country_code": "GRC",
+        "harm_level": "AI hazard",
+        "harm_types": [
+          "Physical (death)",
+          "Human or fundamental rights"
+        ],
+        "harmed_entities": [
+          "General public"
+        ],
+        "industries": [
+          "Government, security, and defence"
+        ],
+        "principles": [
+          "Safety",
+          "Respect of human rights"
+        ],
+        "autonomy_level": "High-action autonomy (human-out-of-the-loop)",
+        "articles": 11,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "904386fafce3777c",
+      "kind": "incident",
+      "title": "Sydney AI Data Centre Cancelled After Environmental Concerns",
+      "url": "https://oecd.ai/en/incidents/2026-11-08-57ca",
+      "source_id": "oecd-aim-australia",
+      "source_name": "OECD AI Incidents Monitor — Australia",
+      "category": "AI incidents",
+      "publisher": "OECD AI Incidents Monitor",
+      "published": "2026-11-08T00:00:00+00:00",
+      "first_seen": "2026-11-12T06:56:14.911310+00:00",
+      "summary": "Developers Stockland and John Boyd Properties cancelled plans for a major AI data centre in Sydney's Arncliffe area following strong community opposition. Residents and environmental groups cited risks to the local ecosystem, water and electricity demand, and pollution, averting potential environmental harm from the…",
+      "tldr": "",
+      "relevance": 3,
+      "relevance_reason": "AI incident in Australia",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [],
+      "incident": {
+        "source": "oecd_aim",
+        "incident_id": "2026-11-08-57ca",
+        "country": "Australia",
+        "country_code": "AUS",
+        "harm_level": "AI hazard",
+        "harm_types": [],
+        "harmed_entities": [],
+        "industries": [
+          "IT infrastructure and hosting",
+          "Environmental services"
+        ],
+        "principles": [
+          "Sustainability"
+        ],
+        "autonomy_level": "",
+        "articles": 3,
+        "aiid_ids": []
+      }
+    },
+    {
+      "id": "3c27a27774473536",
+      "kind": "news",
+      "title": "Australia Weighs AI Data Centre Safeguards",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IeWVmUktPQWlSbllPU3g0VURkajR6UXcyaVpMeXJKbFktRVRwaTJnX3F0d1VPbURJQmtRSzhOZUg2NENobERvQkh0VEdZV2J3MzhpSkY2SHJZNHYyejdRenY4VDNJdHA3dUdDbmJzZ00zZw",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "Oz Arab Media",
+      "published": "2026-11-07T18:31:06+00:00",
+      "first_seen": "2026-11-08T05:44:32.081967+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "AI development in Australia",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
+      "id": "a90da9845eaffe01",
+      "kind": "news",
+      "title": "Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVFNKdFlSLTl6ZndHZTBvOFFta0JaelYzcldkc21kSVJiSHNOcDVBX19xTVY3clpiekZSWmpRbFdtaHdTbVo1d3lNNXJTa3FfQ2NiWHhJV3Vvb3hEekdfQnJDV2xQcU0wUFo4dnBiM050YnhVOVFfYXo4VW5PRWc",
+      "source_id": "provider-policy-coverage",
+      "source_name": "AI provider policy coverage",
+      "category": "AI providers",
+      "publisher": "CNBC",
+      "published": "2026-11-07T13:00:01+00:00",
+      "first_seen": "2026-11-08T05:44:32.081967+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 2,
+      "relevance_reason": "Involves a provider whose policies are monitored here",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": [
+        "Anthropic_Legal_Policies"
+      ]
+    },
+    {
+      "id": "a24a9e3631e25208",
+      "kind": "news",
+      "title": "Government faces pressure to reduce spending",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwTktpdnlvdEpBclNlYjBVSFpPN2c4ZjlHcXA1V0N5XzRMbzlfTzU5MzJCSDBaZmtoQXNSa3NRS0VkbXpmRy1SUXhOSmZrTEw1M29lWFBLUE5MdDBhX2Z5YnV5ZTFpSEVNRjlaNjA4NHZkcHZyNkE",
+      "source_id": "au-public-sector-ai",
+      "source_name": "APS & government AI coverage",
+      "category": "Australian news",
+      "publisher": "Ticker News",
+      "published": "2026-11-07T09:49:05+00:00",
+      "first_seen": "2026-11-08T05:44:32.081967+00:00",
+      "summary": "",
+      "tldr": "",
+      "relevance": 1,
+      "relevance_reason": "General AI news",
+      "relevance_source": "keywords",
+      "topics": [],
+      "related_policies": []
+    },
+    {
       "id": "e4b1dc0bd532e66c",
       "kind": "news",
       "title": "Anthropic IPO announcement odds drop on Kalshi following midterms and AI sell-off",
